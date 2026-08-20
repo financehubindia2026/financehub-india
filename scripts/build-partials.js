@@ -68,7 +68,7 @@ function apply(file) {
   // Inject / update head partial
 if (HEAD_CLOSE_RE.test(html)) {
   const hasAdSense = html.includes("pagead2.googlesyndication.com");
-  const hasGA4 = html.includes("G-H6F7NMRFB6");
+  const hasGA4 = html.includes("G-H67PMNRFB6");
 
   // Existing pages already contain the old GA4 head partial.
   // Replace the existing Google Analytics section with the
