@@ -1,14 +1,15 @@
 # FinanceHub India on Vercel
 
-The production build runs `npm run build` with Node.js 22 or newer. It uses the existing locked Cheerio dependency, writes to `dist/` and keeps the Markdown and generated editorial inputs intact. Only the built directory is public.
+The production build uses the articles in `content/articles`, generates the listings and indexes, and applies the templates in `theme`. Only the resulting `dist/` directory is published. Use Node.js 22 or newer.
 
-## Local checks
+## Publishing a change
 
-Run `npm ci`, `npm run build`, then `npm run check:site`. For a browser preview, use a static host that supports Vercel-style clean URLs. The checker verifies article text against the source HTML, publisher ID, local links and fragments, RSS, metadata, sitemap and search results.
+1. Run `npm ci` and `npm run validate` after editing the Markdown.
+2. Run `npm run build`. It runs `npm run publish:force` to regenerate all guides, then `npm run check:generated`, the theme build and `npm run check:site`. Vercel runs this same sequence. A failed check stops the release.
+3. Review the article and index changes. Preview `dist/` on a server supporting clean URLs. Check the article text, reference links, desktop and mobile navigation and ad previews. The automated checks do not substantiate financial claims.
+4. Commit the changes including the regenerated files. Verify the deployment status and test the production routes, sitemap, RSS and search after the build completes.
 
-## Editorial changes
-
-The original editing workflow remains available. After updating Markdown, use the existing `npm run publish` workflow to regenerate article HTML, topic listings and search data. Review the changes to those files, then build and check again. The homepage, archive introduction and updated About page come from the templates here. Do not edit the files in `dist/` directly.
+When merging guides, retire the superseded Markdown and generated HTML together. Add permanent redirects for both forms of the old article URL in `vercel.json`. Remove any obsolete generated tag pages and replace their links with the relevant guide or topic. Never edit `dist/` directly.
 
 ## Monetisation and privacy
 

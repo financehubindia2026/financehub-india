@@ -12,9 +12,9 @@ tags:
   - NSE IPO
   - BSE IPO
   - Beginner Investing
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,215 +30,74 @@ faqs:
   - question: What is listing gain?
     answer: Profit made when stock price rises on listing day.
 ---
-<p class="lead">When you hear that a company is “going public,” it often means it is launching an IPO. Many investors in India get excited about IPOs because they offer an opportunity to invest in companies at an early stage of listing in the stock market. But before investing, it is important to understand what an IPO really is, how it works, and how you can apply for one safely. This guide explains IPOs in simple terms for beginners in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>SIP assets now represent about 1 in every 5 rupees held across the entire Indian mutual fund industry.</p><span class="fact-source">Source: AMFI Monthly Data, March 2026</span></div></div>
+<p class="lead">An Initial Public Offering (IPO) is an offer through which a company offers shares to the public and seeks listing on a stock exchange, subject to the applicable process. An IPO gives investors an opportunity to apply for shares, but allotment is not guaranteed and the listing price can be below the offer price.</p>
 
-## What Is IPO?
+## Why companies launch IPOs
 
-IPO stands for:
+A company may raise capital for expansion, working capital, debt repayment or other disclosed purposes. An offer may also include an offer for sale by existing shareholders, in which case those shareholders—not the company—receive the proceeds for the shares sold. Read the offer document to understand the purpose and use of proceeds.
 
-### Initial Public Offering
+## Key IPO documents
 
-It is the process through which a private company offers its shares to the public for the first time.
+- **Draft Red Herring Prospectus (DRHP):** draft disclosure document filed before the offer, subject to the applicable review process.
+- **Red Herring Prospectus (RHP):** offer document containing material information and the price band/offer details before final pricing.
+- **Prospectus:** final offer document filed as required.
 
-### Simple Meaning
+Review the business, risk factors, financial statements, litigation, promoter/shareholding details, related-party transactions, offer-for-sale component, valuation discussion and use of proceeds. Do not rely only on subscription headlines or social-media commentary.
 
-An IPO is when a private company becomes a publicly traded company.
+## How an IPO application works
 
-## Why Companies Launch IPO
+1. Confirm the IPO is open and read the official offer document.
+2. Check the investor category, lot size, price band and application conditions.
+3. Apply through an eligible broker/bank/platform using the permitted process.
+4. Under ASBA, the application amount is blocked in the bank account up to the relevant amount; it is debited if shares are allotted and unblocked if not allotted, subject to bank processing.
+5. Check the application status and allotment through official channels.
+6. If allotted, shares are credited to the demat account; if not, the blocked amount is released.
 
-Companies go public for several reasons:
+SEBI's investor education material explains ASBA and IPO applications. Follow the bank, exchange, registrar and broker instructions for the specific offer.
 
-## 1\. Raise Capital
+## What to assess before applying
 
-To fund:
+- What does the company do and how does it make money?
+- Is revenue and cash flow sustainable?
+- How much debt does it have?
+- What are the key risk factors and contingent liabilities?
+- How will the IPO proceeds be used?
+- Is the offer mainly a fresh issue, an offer for sale, or a mix?
+- How does the valuation compare with relevant listed peers?
+- Are there governance or related-party concerns?
+- Can you afford a loss if the share lists below the offer price?
 
--   Expansion
--   New projects
--   Debt repayment
+## IPO risks
 
-## 2\. Increase Brand Visibility
+- Listing price may be lower than the issue price.
+- The offer valuation may be aggressive.
+- The company may have a limited listed-market track record.
+- Business, regulatory, governance and industry risks remain after listing.
+- Oversubscription does not prove that the IPO is fairly valued.
+- An application does not guarantee allotment.
 
-Public listing improves credibility.
+## Common mistakes
 
-## 3\. Provide Exit to Early Investors
+- Applying only because an IPO is heavily discussed.
+- Assuming a listing gain is certain.
+- Ignoring offer-for-sale proceeds and use of fresh capital.
+- Reading only the company summary and not the risk factors.
+- Applying through unofficial links or sharing OTPs.
+- Borrowing money to apply for an IPO without understanding the risk.
 
-Early investors can sell their shares.
+## Fresh issue versus offer for sale
 
-## 4\. Liquidity
+In a fresh issue, the company issues new shares and receives the proceeds for the stated purposes in the offer document. In an offer for sale (OFS) within an IPO, existing shareholders sell some of their shares and receive those proceeds. An IPO can include both components. This distinction matters when assessing whether the company itself is raising new capital or existing investors are selling holdings.
 
-Shares can be easily traded in the market.
+## Listing gains are uncertain
 
-## How IPO Works in India
+The listing price depends on market demand, valuation, company information and market conditions at the time of listing. Strong subscription demand does not guarantee a positive listing return. An investor should be willing to hold the shares at a price below the offer price or accept a loss if the market reprices the company.
 
-In India, IPOs are regulated and listed on:
+## Official references
 
--   NSE
--   BSE
+- <a href="https://investor.sebi.gov.in/ipo_through_asba.html" target="_blank" rel="noopener noreferrer">SEBI Investor — Apply in an IPO through ASBA</a>
+- <a href="https://investor.sebi.gov.in/iematerial.html" target="_blank" rel="noopener noreferrer">SEBI Investor — IPO education material</a>
+- <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" target="_blank" rel="noopener noreferrer">NSE — IPO information and issue details</a>
 
-### IPO Process Steps
-
-## Step 1: Company Files DRHP
-
-Draft Red Herring Prospectus is submitted to regulators.
-
-It includes:
-
--   Financial details
--   Business model
--   Risks
-
-## Step 2: Approval
-
-Regulators review and approve IPO.
-
-## Step 3: Price Band Is Set
-
-Company decides:
-
--   Minimum price
--   Maximum price
-
-## Step 4: IPO Opens for Subscription
-
-Investors can apply for shares.
-
-## Step 5: Allotment
-
-Shares are allotted based on demand.
-
-## Step 6: Listing
-
-Shares are listed on stock exchanges.
-
-## Types of IPO Investors
-
-## 1\. Retail Investors
-
-Individual investors applying for IPO shares.
-
-## 2\. Qualified Institutional Buyers (QIB)
-
-Mutual funds, banks, insurance companies.
-
-## 3\. High Net Worth Individuals (HNI)
-
-Large individual investors.
-
-## How to Invest in IPO Step by Step
-
-## Step 1: Open Demat Account
-
-Required to hold shares electronically.
-
-## Step 2: Choose Broker
-
-Use apps like:
-
--   Zerodha
--   Groww
--   Upstox
-
-## Step 3: Find IPO Section
-
-Go to IPO section in trading app.
-
-## Step 4: Enter Application Details
-
--   Number of lots
--   Price (or cut-off price)
-
-## Step 5: Apply Using UPI
-
-Payment is blocked until allotment.
-
-## Step 6: Wait for Allotment
-
-If selected, shares are credited.
-
-## Example of IPO Investment
-
-Company IPO Price: ₹100 per share
-
-Lot Size: 10 shares
-
-Investment Required: ₹1,000 per lot
-
-If allotted: Shares appear in Demat account.
-
-## What Happens After IPO Listing?
-
-After listing:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Share price starts fluctuating ✔ You can sell or hold shares ✔ Market demand decides price</span></li></ul>
-
-## Benefits of Investing in IPO
-
-## 1\. Early Entry Opportunity
-
-Invest before public trading begins.
-
-## 2\. Potential Listing Gains
-
-Price may rise on listing day.
-
-## 3\. Access to Growing Companies
-
-Opportunity to invest in expanding businesses.
-
-## Risks of IPO Investing
-
-## 1\. No Guaranteed Listing Gains
-
-Price may fall after listing.
-
-## 2\. Valuation Risk
-
-IPO may be overpriced.
-
-## 3\. Market Volatility
-
-Price fluctuates after listing.
-
-## 4\. Allocation Risk
-
-High demand may lead to no allotment.
-
-### IPO vs Secondary Market
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>IPO</th><th>Secondary Market</th></tr></thead><tbody><tr><td>Stage</td><td>First listing</td><td>Ongoing trading</td></tr><tr><td>Price</td><td>Fixed band</td><td>Market-driven</td></tr><tr><td>Access</td><td>Limited</td><td>Open daily</td></tr><tr><td>Risk</td><td>Higher uncertainty</td><td>Based on performance</td></tr></tbody></table></div>
-
-## How IPO Allotment Works
-
-IPO shares are allotted based on demand.
-
-If oversubscribed:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Lottery system is used (for retail investors)</span></li></ul>
-
-## Example of Oversubscription
-
-If 1 lakh shares available but 10 lakh applications: Only 1 in 10 investors may get allotment.
-
-## Common IPO Mistakes
-
-## 1\. Investing Based on Hype
-
-Avoid blindly following trends.
-
-## 2\. Ignoring Financials
-
-Always check company fundamentals.
-
-## 3\. Expecting Guaranteed Profit
-
-IPO listing gains are not guaranteed.
-
-## 4\. Investing Entire Savings
-
-Start small and diversify.
-
-## Tips for Beginners
-
-<ul class="check-list good"><li><span class="ico"></span><span>Study company DRHP ✔ Check financial history ✔ Invest only surplus money ✔ Avoid emotional decisions ✔ Think long term</span></li></ul>
+*This article is educational, not an IPO recommendation. Read the official offer document and assess the risk and valuation before applying.*

@@ -11,9 +11,9 @@ tags:
   - NSE Intraday Trading
   - Beginner Trading Guide
   - Share Market Trading
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-10
 featured: false
 image:
 coverAlt:
@@ -29,213 +29,61 @@ faqs:
   - question: What time does intraday trading close?
     answer: "3:30 PM IST in India."
 ---
-<p class="lead">Intraday trading is one of the most popular ways people try to make quick profits in the stock market. Unlike long-term investing, where you hold stocks for years, intraday trading focuses on buying and selling shares within the same trading day. Many beginners are attracted to intraday trading because of the possibility of fast gains. However, it is also one of the riskiest forms of trading. This guide explains what intraday trading is, how it works in India, and what beginners should know before starting in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>SIP assets now represent about 1 in every 5 rupees held across the entire Indian mutual fund industry.</p><span class="fact-source">Source: AMFI Monthly Data, March 2026</span></div></div>
+<p class="lead">Intraday trading means opening and closing a position in a security within the same trading session. It is a short-term trading activity, not a guaranteed way to earn daily income. Prices can move quickly, and costs, spreads, leverage and execution errors can turn a small price movement into a loss.</p>
 
-## What Is Intraday Trading?
+## How intraday trading works
 
-Intraday trading means:
+A trader places an order through a broker and attempts to close the position before the session ends. Brokers may offer an intraday product type with specific margin and square-off rules. These rules, margin requirements and charges vary; check the broker's current terms and exchange rules.
 
-## Buying and selling stocks on the same trading day
+## Costs matter
 
-All positions are squared off before the market closes.
+A trading result is not simply the difference between buy and sell prices. It may be reduced by brokerage, exchange transaction charges, securities transaction tax, stamp duty, GST, SEBI fees, bid-ask spread, slippage and other applicable costs. Repeated small trades can accumulate significant costs.
 
-### Simple Meaning
+## Risk of leverage and forced square-off
 
-You do not hold any shares overnight.
+Some intraday products permit leverage or require less upfront margin than a delivery purchase. Leverage magnifies both gains and losses. If a position moves against the trader, the broker may require additional funds or close the position under its risk policy. A stop-loss order may not execute at the intended price during a gap or fast market.
 
-### Example
+## What the evidence says
 
-You buy 100 shares of a company at ₹200 in the morning.
+SEBI's July 2024 study found that around 7 out of 10 individual traders in the equity cash segment who traded intraday incurred net losses in FY 2022–23. The study also noted that frequent trading was associated with a higher share of loss-makers. This is a study of a defined period and segment, not a prediction for every individual, but it is a strong reason to treat intraday trading cautiously.
 
-Later in the day, you sell them at ₹210.
+## Risk controls to understand before trading
 
-Profit = ₹10 per share
+- Know the maximum amount you can afford to lose without affecting essential expenses.
+- Avoid borrowing money or using emergency savings.
+- Understand the product type, margin, square-off time and brokerage rules.
+- Set a position size and loss limit before placing an order.
+- Avoid trading on unverified tips or paid signal groups.
+- Keep a written record of each trade and its full costs.
+- Stop trading if losses affect your judgment or finances.
 
-If price falls:
+These controls cannot make trading safe or guarantee a positive result.
 
--   Buy at ₹200 Sell at ₹190
--   Loss = ₹10 per share
+## Intraday trading versus investing
 
-## How Intraday Trading Works in India
+| Intraday trading | Long-term investing |
+|---|---|
+| Position generally closed within the session | Shares may be held for months or years |
+| Focus on short-term price movement | Focus on business value and long-term goals |
+| Frequent decisions and transaction costs | Lower trading frequency may reduce repeated costs |
+| Leverage may be offered | Cash delivery investing typically does not require intraday leverage |
+| High risk of rapid losses | Still exposed to market and company risk |
 
-Intraday trading happens on exchanges like:
+## Common misconceptions
 
--   NSE
--   BSE
+**“A small daily target is easy.”** Small targets do not remove market uncertainty or trading costs.
 
-## Step-by-Step Process
+**“A stop-loss guarantees the exit price.”** A stop order may execute at a different price in a fast or gapping market.
 
-## Step 1: Open Trading Account
+**“More trades mean more chances to profit.”** More trades can also mean more costs and more opportunities for mistakes.
 
-You need:
+**“A broker's margin offer means the trade is suitable.”** Margin availability is not a recommendation or protection against loss.
 
--   Demat account
--   Trading account
+## Official references
 
-## Step 2: Select Intraday Mode
+- <a href="https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2024/sebi-study-finds-that-7-out-of-10-individual-intraday-traders-in-equity-cash-segment-make-losses_84948.html" target="_blank" rel="noopener noreferrer">SEBI — Intraday trading study (July 2024)</a>
+- <a href="https://investor.sebi.gov.in/securities-risks_trade_derivatives.html" target="_blank" rel="noopener noreferrer">SEBI Investor — Securities-market risks</a>
+- <a href="https://investor.sebi.gov.in/iematerial.html" target="_blank" rel="noopener noreferrer">SEBI Investor — Investor education material</a>
 
-Broker platforms offer an intraday option.
-
-## Step 3: Choose Stock
-
-Select liquid stocks (high volume trading stocks).
-
-## Step 4: Buy or Sell
-
-You can:
-
--   Buy first and sell later (long trade)
--   Sell first and buy later (short trade)
-
-## Step 5: Square Off Position
-
-All trades must be closed before market closes (3:30 PM IST).
-
-## Key Features of Intraday Trading
-
-## 1\. Same-Day Settlement
-
-Positions are not carried overnight.
-
-## 2\. Leverage
-
-Brokers allow traders to trade larger amounts using margin.
-
-## 3\. High Liquidity
-
-Focus on actively traded stocks.
-
-## 4\. Fast Decisions Required
-
-Timing is extremely important.
-
-### Intraday Trading Example
-
-Capital: ₹10,000 Leverage: 5x
-
-Total Exposure: ₹50,000
-
-Stock Movement:
-
--   ₹100 → ₹105
--   Profit = ₹5 per share
-
-## Strategies Used in Intraday Trading
-
-## 1\. Scalping
-
-Small profits multiple times a day.
-
-## 2\. Momentum Trading
-
-Following strong price movements.
-
-## 3\. Breakout Trading
-
-Entering when price breaks key levels.
-
-## 4\. News-Based Trading
-
-Trading based on market news.
-
-## Best Stocks for Intraday Trading
-
-Traders usually prefer:
-
-<ul class="check-list good"><li><span class="ico"></span><span>High volume stocks ✔ Large cap stocks ✔ Low spread stocks</span></li></ul>
-
-### Examples
-
--   Banking stocks
--   IT stocks
--   Index stocks
-
-## Risks of Intraday Trading
-
-## 1\. High Volatility
-
-Prices can move rapidly.
-
-## 2\. Leverage Risk
-
-Losses can also be amplified.
-
-## 3\. Emotional Stress
-
-Quick decisions can lead to mistakes.
-
-## 4\. No Overnight Holding
-
-You must exit even at a loss.
-
-### Intraday Trading vs Delivery Trading
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>Intraday</th><th>Delivery</th></tr></thead><tbody><tr><td>Holding Period</td><td>Same day</td><td>Long term</td></tr><tr><td>Risk</td><td>High</td><td>Moderate</td></tr><tr><td>Leverage</td><td>Yes</td><td>No</td></tr><tr><td>Purpose</td><td>Short-term profit</td><td>Wealth building</td></tr></tbody></table></div>
-
-## Common Mistakes in Intraday Trading
-
-## 1\. Overtrading
-
-Too many trades increase losses.
-
-## 2\. No Stop Loss
-
-Can lead to large losses.
-
-## 3\. Emotional Trading
-
-Fear and greed dominate decisions.
-
-## 4\. Ignoring Trends
-
-Trading against market direction.
-
-## 5\. Using Too Much Leverage
-
-Increases risk significantly.
-
-## Beginner Tips for Intraday Trading
-
-## 1\. Start With Small Capital
-
-Avoid large losses initially.
-
-## 2\. Use Stop Loss
-
-Protect your capital.
-
-## 3\. Trade Liquid Stocks
-
-Easier entry and exit.
-
-## 4\. Avoid Overtrading
-
-Quality over quantity.
-
-## 5\. Learn Technical Analysis
-
-Understand charts and trends.
-
-### Example Intraday Trading Day
-
-9:30 AM: Buy stock at ₹150 11:00 AM: Price rises to ₹155 Decision: Hold
-
-2:00 PM: Price drops to ₹152 Decision: Sell
-
-Profit/Loss depends on timing and strategy.
-
-### Who Should Avoid Intraday Trading?
-
-<ul class="check-list bad"><li><span class="ico"></span><span>Beginners without knowledge ✗ Emotionally sensitive traders ✗ People seeking guaranteed income ✗ Long-term investors</span></li></ul>
-
-### Taxation on Intraday Trading
-
-Intraday trading profits are treated differently from long-term investments and may fall under trading income.
-
-Tax treatment depends on:
-
--   Income classification rules
--   Holding period (same day = trading income)
--   Applicable tax slabs
+*This article is educational, not a trading strategy or recommendation. Intraday trading can result in substantial losses, including losses greater than the amount expected when leverage is involved.*

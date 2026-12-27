@@ -385,3 +385,9 @@ html:has(dialog[open]){overflow:hidden}
  .homepage .placement{margin-top:22px}
  .homepage #ad-home-guides{margin-bottom:26px}
 }
+
+/* Tables authored in Markdown need the same contrast and spacing as legacy tables. */
+.article-prose table:not(.data-table){border-collapse:collapse;margin:16px 0 26px;font-size:.97rem;line-height:1.6}
+.article-prose table:not(.data-table) :is(th,td){padding:12px 14px;min-width:8rem;vertical-align:top;text-align:left;border-bottom:1px solid var(--border)}
+.article-prose table:not(.data-table) th{background:var(--surface-2);color:var(--ink);font-weight:650}
+.article-prose a{overflow-wrap:anywhere}

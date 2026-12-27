@@ -11,9 +11,9 @@ tags:
   - Recurring Deposit
   - Banking Guide India
   - Deposit Accounts
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: A recurring deposit is designed to encourage regular savings.
 ---
 <p class="lead">Choosing the right bank account is one of the most important financial decisions. Different types of bank accounts are designed for different purposes, such as saving money, managing business transactions, earning interest, or building disciplined savings habits. Many people open a bank account without fully understanding its features, which can lead to unnecessary charges, missed opportunities, or inefficient money management. This guide explains the major types of bank accounts available in India and helps you understand which account may be most suitable for your needs in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI’s annual transaction volume grew from about 2 crore transactions in FY 2016-17 to over 24,000 crore in FY 2025-26 — roughly a 12,000-fold increase in under a decade.</p><span class="fact-source">Source: RBI / NPCI, FY 2025-26 annual data</span></div></div>
 
 ## Why Bank Accounts Are Important
 
@@ -264,3 +262,20 @@ Recurring deposit.
 ## Bank Account Selection Checklist
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Identify your purpose</span></li><li><span class="ico"></span><span>Compare account features</span></li><li><span class="ico"></span><span>Review charges</span></li><li><span class="ico"></span><span>Check digital banking facilities</span></li><li><span class="ico"></span><span>Add nominee details</span></li><li><span class="ico"></span><span>Activate transaction alerts</span></li><li><span class="ico"></span><span>Understand account terms</span></li></ul>
+
+## Understand Basic Savings Bank Deposit Accounts
+
+Ask the bank about a Basic Savings Bank Deposit Account (BSBDA) if you need essential banking services without a minimum-balance requirement. RBI's framework sets out basic services and permits banks to price additional value-added services transparently. Eligibility, transaction conditions and the bank's current operating terms should be confirmed before opening the account. Do not assume that a BSBDA and a regular savings account can both be maintained at the same bank without restrictions.
+
+## Deposit Safety: Know the DICGC Limit
+
+Eligible savings, current, fixed and recurring deposits are covered by DICGC up to ₹5 lakh per depositor per bank, including principal and interest, when held in the same right and capacity. Deposits across branches of the same bank are aggregated. Accounts at different insured banks are assessed separately. This is deposit insurance, not a promise that every balance is instantly accessible during a bank restriction or failure.
+
+Compare account charges, minimum-balance rules, cash limits, debit-card fees, nomination, premature FD/RD rules and digital access before selecting an account.
+
+## Sources and Official References
+
+- [DICGC – Frequently Asked Questions](https://www.dicgc.org.in/FAQs)
+- [RBI – Basic Savings Bank Deposit Account framework](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=9862)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

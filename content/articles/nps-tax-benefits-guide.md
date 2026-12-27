@@ -11,215 +11,90 @@ tags:
   - NPS Investment
   - Tax Saving Investments
   - Pension Planning
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
 faqs:
-  - question: What is NPS?
-    answer: NPS is a retirement-focused investment scheme designed to help individuals build a pension corpus.
-  - question: Is NPS good for tax saving?
-    answer: NPS offers tax benefits under applicable tax provisions.
-  - question: Is NPS suitable for retirement planning?
-    answer: Yes, retirement planning is its primary objective.
-  - question: Can self-employed individuals invest in NPS?
-    answer: Yes.
-  - question: Is NPS risk-free?
-    answer: No. Returns are market-linked and involve investment risk.
+  - question: "Is NPS risk-free?"
+    answer: "No. NPS investments are market-linked and the corpus can fluctuate."
+  - question: "Can a self-employed person contribute to NPS?"
+    answer: "Yes, subject to the scheme's eligibility and account rules. The tax deduction available depends on the applicable law and regime."
+  - question: "Is an NPS deduction available in the default new tax regime?"
+    answer: "Employer contribution deductions under Section 124(1) and (2) are expressly retained under Section 202(2), subject to limits. The separate own-contribution deduction under Section 124(3) is not included in that exception."
+  - question: "Is the entire NPS corpus tax-free at exit?"
+    answer: "Do not assume that. Tax treatment depends on the exit route, the portion used to purchase an annuity and the law applicable at that time. Annuity income is generally taxable when received."
 ---
-<p class="lead">Retirement planning is one of the most important financial goals, yet many individuals delay it until later in life. The National Pension System (NPS) is a government-regulated retirement savings scheme that helps investors build a retirement corpus while also offering tax benefits. Because of its long-term wealth creation potential and tax-saving advantages, NPS has become a popular option among salaried employees, self-employed individuals, and professionals. This guide explains how NPS works, its tax benefits, advantages, risks, and whether it should be part of your financial plan in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>Under the new tax regime for FY 2026-27, income up to ₹12 lakh can be effectively tax-free thanks to the Section 87A rebate — and up to ₹12.75 lakh for salaried taxpayers after the standard deduction.</p><span class="fact-source">Source: Union Budget 2026 / Income Tax Department</span></div></div>
+<p class="lead">The National Pension System (NPS) is a defined-contribution retirement savings arrangement regulated by the Pension Fund Regulatory and Development Authority (PFRDA). Contributions are invested in market-linked asset classes, so the final value is not guaranteed. NPS tax treatment depends on who contributes, the tax regime selected, the tax year and the rules governing withdrawal.</p>
 
-## What Is NPS?
+<div class="fact-callout"><span class="fact-icon">ℹ️</span><div class="fact-body"><span class="fact-label">Which tax law applies?</span><p>For income earned from 1 April 2025 to 31 March 2026 (AY 2026–27), the Income-tax Act, 1961 continues to apply. For income earned from 1 April 2026 to 31 March 2027 (Tax Year 2026–27), use the Income-tax Act, 2025. The old Act still governs earlier tax years and related proceedings. Check the applicable year and regime before using a deduction or rate.</p><span class="fact-source"><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department: new Act transition FAQs</a> · <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Official tax calculator guidance</a></span></div></div>
 
-NPS stands for:
+## How NPS works
 
-### National Pension System
+An NPS subscriber contributes to an individual pension account. The contribution is invested according to the subscriber's selected investment choice and permitted asset allocation. The account value changes with the performance of the underlying investments and applicable charges.
 
-It is a voluntary retirement-focused investment scheme designed to help individuals accumulate savings during their working years and receive income after retirement.
+NPS is designed for long-term retirement accumulation. It is not a bank deposit, and market risk, inflation risk, annuity pricing and withdrawal restrictions should be understood before contributing.
 
-### Simple Meaning
+## Tax treatment: old Act and new Act
 
-You invest regularly during your career to build a retirement fund.
+### Income governed by the Income-tax Act, 1961
 
-## Why NPS Is Popular
+For years governed by the 1961 Act, NPS deductions are commonly discussed under Section 80CCD. The availability and amount depend on whether the contribution is made by the employee, self-employed individual or employer, and on the tax regime. The additional self-contribution deduction under Section 80CCD(1B) is not available under the default Section 115BAC regime. Employer contribution treatment is governed by the applicable provisions and limits.
 
-**Retirement Planning:** Helps create a long-term retirement corpus.
+### Tax Year 2026–27 under the Income-tax Act, 2025
 
-**Tax Benefits:** Offers deductions under applicable tax provisions.
+The relevant provisions are reorganised:
 
-### Low Cost Structure
+| Contribution type | New Act reference | Key point |
+|---|---|---|
+| Employer contribution to a notified pension scheme | Section 124(1) and (2) | Deduction is limited to the prescribed percentage of salary. |
+| Individual's own contribution | Section 124(3) | Deduction is capped at ₹50,000, subject to conditions and no double claim. |
+| Eligible specified payments listed in Schedule XV | Section 123 | Aggregate deduction is capped at ₹1.5 lakh, subject to the Schedule's conditions. |
 
-Generally has lower management costs compared to many investment products.
+For employer contributions under Section 124(1), the statutory salary percentage is generally 14% for Central/State Government employers and 10% for other employers. Where the taxpayer's income is computed under Section 202(1), the 10% limit for other employers is treated as 14% under Section 124(2).
 
-**Market-Linked Growth:** Provides exposure to multiple asset classes.
+**Regime distinction:** Section 202(2) specifically preserves Section 124(1) and 124(2), but not Section 124(3), among the Chapter VIII deductions it permits. Therefore, do not assume that an individual's own ₹50,000 NPS contribution deduction is available under the default Section 202(1) regime. Section 123 deductions are also not available under Section 202(1). A valid opt-out to the normal regime may change the deduction position.
 
-### Who Can Invest in NPS?
+## Worked illustration: employer contribution
 
-NPS is available to:
+Suppose an eligible employee's salary, as defined for this provision, is ₹8,00,000 and the employer contributes 12% of that salary to the notified pension scheme. The amount potentially deductible under Section 124(1) is subject to the applicable percentage cap for that employer and the selected tax regime. This illustration does not calculate the employee's final tax; payroll definitions and the statutory cap must be checked.
 
-<ul class="check-list good"><li><span class="ico"></span><span>Salaried employees</span></li><li><span class="ico"></span><span>Self-employed individuals</span></li><li><span class="ico"></span><span>Professionals</span></li><li><span class="ico"></span><span>Business owners</span></li><li><span class="ico"></span><span>Young investors planning retirement</span></li></ul>
+## Investment choices and risk
 
-## How NPS Works
+NPS offers exposure to asset classes such as equity, corporate debt and government securities, subject to scheme rules and investment choice. A higher equity allocation can increase volatility; debt exposure also carries interest-rate and credit risks. Review the current scheme information, investment choice, charges and risk disclosures rather than assuming NPS is risk-free because it is regulated.
 
-## Step 1: Open an NPS Account
+## Withdrawals and annuity
 
-An NPS account is opened through authorized channels.
+NPS exit and withdrawal rules depend on subscriber category, age, reason for exit, accumulated corpus and the regulations in force at the time. Some exit routes require part of the corpus to be used to purchase an annuity; annuity income may be taxable under the applicable law. Do not rely on an old withdrawal percentage or tax exemption table without checking the latest PFRDA exit regulations and tax rules.
 
-## Step 2: Make Contributions
+## NPS versus PPF and ELSS
 
-Invest money regularly or through lump-sum contributions.
+| Feature | NPS | PPF | ELSS |
+|---|---|---|---|
+| Main purpose | Retirement accumulation | Long-term government small-savings account | Equity mutual fund with tax-saving feature where eligible |
+| Return profile | Market-linked | Government-notified interest rate | Market-linked equity |
+| Liquidity | Restricted by exit rules | Long tenure with limited permitted withdrawals/loans | Each purchase has a 3-year lock-in |
+| Main risks | Market, annuity and liquidity risks | Inflation and rate-reset risk | Equity-market risk |
 
-## Step 3: Investments Are Managed
+These products are not interchangeable. Compare their purpose, liquidity and tax treatment rather than selecting solely by a deduction headline.
 
-Funds are invested across selected asset classes.
+## Before contributing: checklist
 
-## Step 4: Build Retirement Corpus
+1. Confirm the tax year and the Act that applies.
+2. Compare the old/normal and concessional regimes using the official tax calculator.
+3. Identify whether the payment is an employer contribution or your own contribution.
+4. Check the relevant Section 124 or Section 123 condition and prevent double claims.
+5. Review the current NPS scheme, charges, asset allocation, exit and annuity rules.
+6. Keep contribution statements and employer proof for records.
 
-Investments grow over the long term.
+## Official references
 
-## Step 5: Retirement Benefits
+- <a href="https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf" target="_blank" rel="noopener noreferrer">Income-tax Act, 2025 — Sections 123, 124 and 202</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department — new Act transition FAQs</a>
+- <a href="https://www.pfrda.org.in/" target="_blank" rel="noopener noreferrer">PFRDA — official NPS regulator</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Income Tax Department — tax calculator manual</a>
 
-Benefits become available according to applicable NPS rules.
-
-### Asset Classes in NPS
-
-NPS investments can be allocated across different asset categories.
-
-**Equity (E):** Invests in stock market-related assets.
-
-### Characteristics
-
-<ul class="check-list good"><li><span class="ico"></span><span>Higher growth potential</span></li><li><span class="ico"></span><span>Higher volatility</span></li></ul>
-
-**Corporate Debt (C):** Invests in corporate bonds.
-
-### Characteristics
-
-<ul class="check-list good"><li><span class="ico"></span><span>Moderate risk</span></li><li><span class="ico"></span><span>Potentially stable returns</span></li></ul>
-
-**Government Securities (G):** Invests in government debt instruments.
-
-### Characteristics
-
-<ul class="check-list good"><li><span class="ico"></span><span>Lower risk</span></li><li><span class="ico"></span><span>Greater stability</span></li></ul>
-
-### Tax Benefits of NPS
-
-One of the biggest attractions of NPS is its tax-saving potential.
-
-### Section 80C Benefits
-
-NPS contributions may qualify for deductions within the overall Section 80C framework, subject to prevailing tax rules.
-
-### Additional NPS Tax Benefit
-
-NPS may also provide additional tax-saving opportunities beyond the standard Section 80C limit under applicable provisions.
-
-### Employer Contributions
-
-Certain employer contributions to NPS may receive tax benefits subject to current tax regulations.
-
-## Example of NPS Tax Saving
-
-Suppose:
-
--   Annual Income = ₹12 lakh
--   NPS Contribution = Eligible amount
-
-Result:
-
-Taxable income may reduce according to applicable deduction limits and tax rules.
-
-## Benefits of NPS
-
-**Long-Term Wealth Creation:** Regular investing supports retirement planning.
-
-**Tax Efficiency:** Provides multiple tax-saving opportunities.
-
-**Diversification:** Exposure to different asset classes.
-
-### Professional Fund Management
-
-Investments are managed by professional fund managers.
-
-**Retirement Security:** Creates a dedicated retirement corpus.
-
-## Advantages of NPS
-
-**Disciplined Investing:** Encourages long-term financial planning.
-
-**Flexibility:** Investors can choose investment preferences.
-
-### Low Cost
-
-Generally cost-efficient compared to many retirement products.
-
-### Compounding Benefits
-
-Long investment horizons may support significant corpus growth.
-
-### Risks of NPS
-
-Like any investment product, NPS has risks.
-
-**Market Risk:** Returns are influenced by market performance.
-
-**Long-Term Commitment:** Primarily designed for retirement savings.
-
-### Limited Liquidity
-
-Access to funds may be restricted under certain conditions.
-
-### NPS vs PPF
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>NPS</th><th>PPF</th></tr></thead><tbody><tr><td>Risk Level</td><td>Moderate</td><td>Low</td></tr><tr><td>Return Type</td><td>Market Linked</td><td>Government-Determined Interest</td></tr><tr><td>Tax Benefits</td><td>Yes</td><td>Yes</td></tr><tr><td>Retirement Focus</td><td>Strong</td><td>Moderate</td></tr><tr><td>Liquidity</td><td>Limited</td><td>Limited</td></tr><tr><td>Growth Potential</td><td>Higher</td><td>Moderate</td></tr></tbody></table></div>
-
-### NPS vs ELSS
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>NPS</th><th>ELSS</th></tr></thead><tbody><tr><td>Objective</td><td>Retirement Planning</td><td>Wealth Creation</td></tr><tr><td>Tax Benefits</td><td>Yes</td><td>Yes</td></tr><tr><td>Risk Level</td><td>Moderate</td><td>Moderate to High</td></tr><tr><td>Liquidity</td><td>Lower</td><td>Higher</td></tr><tr><td>Investment Horizon</td><td>Long-Term</td><td>Long-Term</td></tr></tbody></table></div>
-
-## Who Should Consider NPS?
-
-**Young Professionals:** Benefit from long-term compounding.
-
-### Salaried Employees
-
-Can combine retirement planning with tax savings.
-
-**Self-Employed Individuals:** Can build retirement security independently.
-
-**Long-Term Investors:** Suitable for retirement-focused goals.
-
-## Common NPS Mistakes
-
-**Starting Too Late:** Delays reduce compounding benefits.
-
-**Ignoring Asset Allocation:** Improper allocation may affect outcomes.
-
-### Investing Only for Tax Benefits
-
-Retirement planning should remain the primary objective.
-
-### Not Reviewing Contributions
-
-Periodic review helps align investments with goals.
-
-## Sample NPS Strategy
-
-### Age 25–35
-
-Higher equity exposure may suit long-term investors.
-
-**Age 35–50:** Balanced asset allocation may be appropriate.
-
-### Age 50+
-
-Greater focus on stability and capital preservation.
-
-### Smart Tips for NPS Investors
-
-<ul class="check-list good"><li><span class="ico"></span><span>Start early</span></li><li><span class="ico"></span><span>Invest regularly</span></li><li><span class="ico"></span><span>Review allocation periodically</span></li><li><span class="ico"></span><span>Focus on retirement goals</span></li><li><span class="ico"></span><span>Use tax benefits efficiently</span></li></ul>
+*This article is for general education and is not personal tax, investment or retirement advice. Check the latest PFRDA rules and obtain professional advice for complex tax or exit situations.*

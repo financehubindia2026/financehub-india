@@ -11,7 +11,7 @@ const __dirname = path.dirname(__filename);
 export const ROOT = path.resolve(__dirname, "..", "..");
 export const SITE_URL = "https://financehub-india.vercel.app";
 export const SITE_NAME = "FinanceHub India";
-export const DEFAULT_AUTHOR = "Financehub India";
+export const DEFAULT_AUTHOR = "Kalyan Kumar R";
 
 export const PATHS = {
   contentArticles: path.join(ROOT, "content", "articles"),

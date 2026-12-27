@@ -11,9 +11,9 @@ tags:
   - Monthly Savings Plan
   - Banking Products India
   - Savings Guide
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: Yes. RDs are often considered beginner-friendly savings products.
 ---
 <p class="lead">Many people want to save money regularly but struggle with financial discipline. A Recurring Deposit (RD) is designed to solve this problem by encouraging individuals to save a fixed amount every month. Recurring Deposits have long been one of the most popular banking products in India because they combine simplicity, predictability, and disciplined saving. For students, salaried employees, first-time savers, and individuals with specific short- to medium-term financial goals, an RD can be an effective savings tool. This guide explains what a Recurring Deposit is, how it works, its benefits, risks, and whether it is suitable for your financial goals in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI’s annual transaction volume grew from about 2 crore transactions in FY 2016-17 to over 24,000 crore in FY 2025-26 — roughly a 12,000-fold increase in under a decade.</p><span class="fact-source">Source: RBI / NPCI, FY 2025-26 annual data</span></div></div>
 
 ## What Is a Recurring Deposit?
 
@@ -264,3 +262,20 @@ Automate monthly contributions to avoid missed deposits.
 ## RD Checklist
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Define a savings goal</span></li><li><span class="ico"></span><span>Determine monthly contribution amount</span></li><li><span class="ico"></span><span>Choose suitable tenure</span></li><li><span class="ico"></span><span>Maintain emergency savings separately</span></li><li><span class="ico"></span><span>Automate contributions</span></li><li><span class="ico"></span><span>Review tax implications</span></li><li><span class="ico"></span><span>Track maturity date</span></li><li><span class="ico"></span><span>Stay consistent</span></li></ul>
+
+## RD Safety, Premature Closure and Tax
+
+An RD is a bank deposit, not a market-linked mutual fund. Eligible recurring deposits are included in DICGC insurance, subject to the overall ₹5 lakh per-depositor-per-bank limit for principal and interest across deposits held in the same right and capacity. Opening multiple RDs at different branches of one bank does not multiply that limit.
+
+Before starting an RD, check the minimum instalment, missed-instalment charges, premature-closure formula, loan/overdraft facility (if offered), renewal terms and the consequences of stopping contributions. These are bank-specific. RD interest is generally taxable under applicable income-tax rules; tax deducted at source, where applicable, does not by itself settle the final tax due.
+
+### Choose the Instalment Amount Conservatively
+
+Use an amount that remains affordable after rent, utilities, EMIs, insurance and essential family costs. If you need the money before the RD matures, a flexible savings option may be more suitable despite a lower rate.
+
+## Sources and Official References
+
+- [DICGC – Frequently Asked Questions](https://www.dicgc.org.in/FAQs)
+- [RBI – Term Deposit FAQs](https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=325)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

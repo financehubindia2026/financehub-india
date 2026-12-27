@@ -1,4 +1,6 @@
-# FinanceHub India — Production Certification
+# Historical audit of FinanceHub India (August 2026)
+
+These results describe the August release. For current checks see [the publishing guide](theme/README.md).
 
 **Certification date:** August 1, 2026
 **Audited by:** 3-round static/scripted audit (see AUDIT_REPORT.md, CHANGELOG.md, OPTIMIZATION_REPORT.md for full detail)

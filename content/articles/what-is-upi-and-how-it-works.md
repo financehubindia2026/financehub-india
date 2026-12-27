@@ -11,9 +11,9 @@ tags:
   - UPI Transfer
   - Mobile Payments
   - Cashless Transactions
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-10
 featured: false
 image:
 coverAlt:
@@ -31,7 +31,7 @@ faqs:
 ---
 <p class="lead">India has experienced a digital payments revolution over the past decade, and one of the biggest drivers of this transformation is UPI. Today, millions of people use UPI to pay for groceries, utility bills, online shopping, food delivery, transportation, and business transactions—all within seconds. UPI has made digital payments simple, fast, and accessible to people across urban and rural India. This guide explains what UPI is, how it works, its benefits, security features, and how beginners can start using it in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI’s annual transaction volume grew from about 2 crore transactions in FY 2016-17 to over 24,000 crore in FY 2025-26 — roughly a 12,000-fold increase in under a decade.</p><span class="fact-source">Source: RBI / NPCI, FY 2025-26 annual data</span></div></div>
+
 
 ## What Is UPI?
 
@@ -250,3 +250,21 @@ UPI continues to evolve with:
 ## UPI Beginner Checklist
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Open a bank account</span></li><li><span class="ico"></span><span>Register mobile number with bank</span></li><li><span class="ico"></span><span>Install a trusted UPI application</span></li><li><span class="ico"></span><span>Create a secure UPI PIN</span></li><li><span class="ico"></span><span>Enable device security</span></li><li><span class="ico"></span><span>Learn QR payments</span></li><li><span class="ico"></span><span>Monitor transactions regularly</span></li><li><span class="ico"></span><span>Never share PINs or OTPs</span></li></ul>
+
+## UPI Safety: Receiving Money Is Not the Same as Making a Payment
+
+You generally do not need to enter a UPI PIN to receive money. Entering a PIN authorises a debit from your account. Be cautious if someone asks you to scan a QR code, approve a collect request or enter your PIN to receive a refund, prize or payment. A QR code can be used to initiate a payment; it is not proof that money is being sent to you.
+
+UPI transaction limits can vary by bank, app, customer profile and transaction category. Check the current limit in your bank or payment app before making a high-value payment. If you change your SIM, handset or UPI application, follow the official re-registration process described by NPCI and your bank.
+
+### If a Transaction Fails or You Suspect Fraud
+
+Save the transaction reference and check the status in the app and bank statement before retrying. For an unauthorised transaction, contact your bank immediately. For suspected cyber financial fraud, call 1930 promptly and submit the report at https://cybercrime.gov.in/.
+
+## Sources and Official References
+
+- [NPCI – UPI FAQs](https://www.npci.org.in/what-we-do/upi/faqs)
+- [NPCI – Fraud Awareness](https://www.npci.org.in/fraud-awareness)
+- [RBI – Financial Awareness Messages](https://rbi.org.in/commonman/images/FAME202426022024.pdf)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

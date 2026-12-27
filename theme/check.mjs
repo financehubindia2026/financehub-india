@@ -48,6 +48,9 @@ for(const [route,f] of routes){
     assert.equal($('aside.sidebar > #ad-article-sidebar').length,1,f);
     assert.equal($('.article-prose > #ad-article-middle + h2').length,1,f);
     assert.equal($('.author-box + #ad-article-end').length,1,f);
+    assert($('.article-prose a[href^="https://"]').length>0,'Missing external references in '+f);
+    assert.equal($('.faq-section').length,1,f);
+    assert.equal($('.article-prose h2').filter((_,el)=>/^frequently asked questions$/i.test($(el).text())).length,0,f);
     const prose=$('article.article-prose').clone();
     prose.find('[data-placement]').remove();
     assert.equal(prose.text(),before('article.article-prose').text(),f);
@@ -68,6 +71,14 @@ for(const u of links){
   const [route,anchor]=u.split('#');
   if(anchor) assert(idMap.get(route)?.has(decodeURIComponent(anchor)),u);
 }
+const rules=JSON.parse(read('vercel.json')).redirects;
+const sources=new Set();
+for(const {source,destination,permanent} of rules){
+  assert(!sources.has(source) && !routes.has(source) && permanent,source);
+  assert(content.has(destination),'Redirect target is not an article: '+destination);
+  sources.add(source);
+}
+for(const name of ['rss.xml','sitemap.xml','search.json'])assert.equal(read('dist/'+name),read(name),name);
 const xml=load(read('dist/sitemap.xml'),{xml:true});
 const urls=xml('loc').toArray().map(el=>xml(el).text());
 assert.deepEqual(new Set(urls),indexable);

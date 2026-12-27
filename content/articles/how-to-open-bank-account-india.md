@@ -11,9 +11,9 @@ tags:
   - Banking Guide India
   - Account Eligibility
   - Bank Account Documents
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: Nomination simplifies account administration and provides clarity regarding account-related benefits.
 ---
 <p class="lead">A bank account is often the first step toward financial independence. Whether you want to receive your salary, save money, make digital payments, invest, or access loans, having a bank account is essential. Thanks to digital banking and simplified regulations, opening a bank account in India has become easier than ever. Most banks now offer both online and offline account opening options, allowing customers to complete the process quickly and conveniently. This guide explains how to open a bank account in India, the documents required, eligibility criteria, and important considerations in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI’s annual transaction volume grew from about 2 crore transactions in FY 2016-17 to over 24,000 crore in FY 2025-26 — roughly a 12,000-fold increase in under a decade.</p><span class="fact-source">Source: RBI / NPCI, FY 2025-26 annual data</span></div></div>
 
 ## Why You Need a Bank Account
 
@@ -263,3 +261,20 @@ Examples may include:
 ## Bank Account Opening Checklist
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Choose the right account type</span></li><li><span class="ico"></span><span>Compare banks</span></li><li><span class="ico"></span><span>Gather identity documents</span></li><li><span class="ico"></span><span>Gather address proof</span></li><li><span class="ico"></span><span>Complete KYC requirements</span></li><li><span class="ico"></span><span>Add nominee details</span></li><li><span class="ico"></span><span>Activate mobile banking</span></li><li><span class="ico"></span><span>Enable transaction alerts</span></li></ul>
+
+## Documents and KYC: Check the Bank's Current Requirements
+
+RBI's KYC framework requires customer identification when an account relationship is opened. For an individual, the RBI KYC FAQ lists officially valid documents such as passport, driving licence, proof of possession of Aadhaar, voter identity card, NREGA job card and National Population Register letter, along with PAN or Form 60 and any additional information required for the customer relationship. The bank must confirm the current accepted form and process; do not send identity documents to an unverified agent or link.
+
+If you do not have a standard officially valid document, ask the bank whether a Small Account or another permitted route is available and what operating limits apply. Do not assume that every account has the same minimum balance, debit-card fee, cash transaction limit or digital-banking features.
+
+### Before You Sign
+
+Read the schedule of charges, minimum-balance conditions, debit-card and SMS fees, nomination option, account closure process and grievance contact. Keep the acknowledgement and first statement. Check that your mobile number and email are correct so transaction alerts reach you.
+
+## Sources and Official References
+
+- [RBI – KYC FAQs (updated June 2025)](https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782)
+- [DICGC – Frequently Asked Questions](https://www.dicgc.org.in/FAQs)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

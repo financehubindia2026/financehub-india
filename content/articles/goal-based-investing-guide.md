@@ -11,9 +11,9 @@ tags:
   - Long-Term Investing
   - Personal Finance
   - Financial Planning
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: Yes. It provides structure and improves decision-making.
 ---
 <p class="lead">Many people invest without a clear purpose. They buy stocks because others recommend them, invest in mutual funds because they are popular, or purchase financial products solely for tax benefits. While investing is important, investing without a goal often leads to confusion, poor decisions, and inconsistent results. Successful investors usually follow a different approach:</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>Roughly 65.7 lakh new SIPs were registered in a single month (March 2026) even as markets fell sharply — a sign of how automatic, regular investing keeps going regardless of short-term news.</p><span class="fact-source">Source: AMFI Monthly Data, March 2026</span></div></div>
 
 ## Goal-Based Investing
 
@@ -323,3 +321,19 @@ Focus on:
 <ul class="check-list good"><li><span class="ico"></span><span>Students</span></li><li><span class="ico"></span><span>Employees</span></li><li><span class="ico"></span><span>Freelancers</span></li><li><span class="ico"></span><span>Business owners</span></li><li><span class="ico"></span><span>Families</span></li><li><span class="ico"></span><span>Retirees</span></li></ul>
 
 Any investor can benefit from a goal-oriented approach.
+
+## Match Each Goal to Its Time Horizon
+
+Write down the amount required, the date it is required, how flexible the date is and how much loss you could tolerate without abandoning the goal. Money needed soon generally calls for greater stability and liquidity; longer horizons may allow exposure to market-linked investments, but they do not remove risk.
+
+Do not select a fund or stock because it is labelled “best” or because it recently topped a return table. Compare the benchmark, portfolio, costs, volatility, concentration, exit load, tax treatment and whether the product's risk matches the goal. If a goal is non-negotiable—such as a fee due next year—avoid depending on a market recovery arriving on time.
+
+### Review the Goal, Not the Daily Market
+
+Review progress at a sensible interval and after a material change in income, expenses or goal date. As the target approaches, consider reducing exposure to large losses in a way that is consistent with the product's terms and your circumstances. Illustrative return assumptions are not guaranteed outcomes.
+
+## Sources and Official References
+
+- [RBI – Financial Education Guide](https://www.rbi.org.in/financialeducation/content/guidE310113_F.pdf)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

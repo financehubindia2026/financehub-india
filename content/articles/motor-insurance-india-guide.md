@@ -11,9 +11,9 @@ tags:
   - Third Party Insurance
   - Comprehensive Insurance
   - Motor Insurance Claim
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -29,208 +29,62 @@ faqs:
   - question: "Which is better: third-party or comprehensive insurance?"
     answer: Comprehensive insurance generally provides broader protection.
 ---
-<p class="lead">Owning a car or bike comes with responsibilities beyond fuel and maintenance. Accidents, theft, natural disasters, and third-party liabilities can result in significant financial losses. This is where motor insurance becomes essential. Motor insurance protects vehicle owners from financial losses arising from accidents and other covered events. It is also legally required for vehicles operating on Indian roads. This guide explains motor insurance, its types, benefits, coverage, and claim process in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>India’s Reserve Bank found that digital payment adoption varies meaningfully by age, income, gender, and location — a reminder that ’everyone uses UPI now’ isn’t quite true everywhere yet.</p><span class="fact-source">Source: RBI Survey on Usage of Digital Payments, 2026</span></div></div>
+<p class="lead">Motor insurance helps cover specified liabilities and vehicle losses arising from insured events. Under Section 146 of the Motor Vehicles Act, 1988, a motor vehicle used in a public place must have insurance that meets the statutory third-party requirements, subject to the Act's provisions. Third-party liability cover and own-damage cover serve different purposes.</p>
 
-## What Is Motor Insurance?
+## Third-party insurance
 
-Motor insurance is a contract between a vehicle owner and an insurance company.
+Third-party insurance covers specified legal liabilities for death, bodily injury or property damage to third parties arising from the use of the insured vehicle, subject to the policy and law. It is the statutory minimum cover for most vehicles used in public places. It does not generally pay for damage to the policyholder's own vehicle.
 
-The insurer agrees to provide financial protection against specified vehicle-related risks in exchange for a premium.
+## Own-damage and comprehensive cover
 
-### Simple Meaning
+Own-damage cover can insure the vehicle against specified events such as accidental damage, fire, theft and certain natural or man-made events, subject to exclusions and deductibles. A comprehensive policy typically combines third-party liability with own-damage cover. The exact protection depends on the policy wording and add-ons selected.
 
-Motor insurance helps cover repair costs, damages, and liabilities related to your vehicle.
+## What to check in the policy
 
-## Why Motor Insurance Is Important
+- **Insured Declared Value (IDV):** the policy's declared value basis for total loss/theft settlement, subject to policy terms and depreciation rules.
+- **Deductible:** the amount the policyholder bears for an admissible claim.
+- **Exclusions:** events or circumstances not covered.
+- **Add-ons:** zero depreciation, return-to-invoice, engine protection or roadside assistance may be available with conditions and extra premium.
+- **No Claim Bonus (NCB):** a renewal discount on the own-damage premium when eligibility conditions are met; it is not a reduction in the vehicle's insured value and can be affected by a claim.
+- **Network garages:** check the insurer's current cashless-repair network.
 
-## 1\. Legal Requirement
+## How to compare premiums
 
-Third-party motor insurance is mandatory for vehicles in India.
+Compare the same vehicle details, IDV, cover type, deductible and add-ons. A lower premium may reflect a lower IDV, higher deductible or narrower cover. Review the own-damage premium and third-party premium separately where shown, and check the insurer's service and claim procedure.
 
-## 2\. Financial Protection
+## What to do after an accident
 
-Protects against expensive repair costs.
+1. Protect people and seek medical/emergency help where needed.
+2. Notify police where required, especially for injury, theft or serious third-party damage.
+3. Inform the insurer promptly and obtain a claim number.
+4. Photograph damage and collect relevant details where safe.
+5. Do not authorise repairs before following the insurer's inspection/approval process, except where immediate safety requires action.
+6. Provide the policy, registration certificate, driving licence and other requested documents.
+7. Keep repair bills, survey reports and settlement statements.
 
-## 3\. Third-Party Liability Coverage
+Do not leave the accident scene or make false statements. Follow legal reporting obligations and insurer instructions.
 
-Covers legal liabilities arising from accidents involving others.
+## Common mistakes
 
-## 4\. Peace of Mind
+- Buying only by premium without checking IDV and deductible.
+- Assuming third-party cover pays for damage to your own vehicle.
+- Failing to disclose vehicle modifications or use accurately.
+- Missing renewal and driving with expired cover.
+- Not understanding NCB conditions.
+- Starting repairs before notifying the insurer when inspection is required.
 
-Provides protection against unexpected losses.
+## Understanding No Claim Bonus
 
-## Types of Motor Insurance
+NCB is generally a renewal discount applied to the own-damage portion of a motor policy when the policyholder meets the insurer's claim-free and renewal conditions. It is not a discount on the statutory third-party premium. Check the current policy wording for the NCB scale, transfer rules when selling the vehicle and the effect of a claim. Do not assume NCB is preserved automatically if the policy lapses beyond the permitted period.
 
-## 1\. Third-Party Insurance
+## Add-ons need separate scrutiny
 
-This is the basic and legally required form of motor insurance.
+Zero-depreciation, return-to-invoice, engine-protection and roadside-assistance add-ons may have conditions, limits and exclusions. For example, an engine-protection add-on may apply only to defined events and may require specific maintenance or claim steps. Read the add-on wording rather than relying on the label.
 
-### Covers
+## Official references
 
--   Injury to third parties
--   Death of third parties
--   Damage to third-party property
+- <a href="https://www.indiacode.nic.in/bitstream/123456789/19318/1/the_motor_vehicle_act_1988.pdf" target="_blank" rel="noopener noreferrer">India Code — Motor Vehicles Act, 1988, Section 146</a>
+- <a href="https://irdai.gov.in/" target="_blank" rel="noopener noreferrer">IRDAI — official regulator website</a>
 
-**Does Not Cover:** Damage to your own vehicle
-
-### Example
-
-If your car damages another person’s vehicle:
-
-The insurer may compensate the third party according to policy terms.
-
-## 2\. Comprehensive Insurance
-
-Provides broader protection.
-
-### Covers
-
--   Third-party liabilities
--   Own vehicle damage
--   Theft
--   Fire damage
--   Natural calamities
-
-### Example
-
-If your car is damaged in an accident:
-
-The insurer may cover repair expenses subject to policy conditions.
-
-## 3\. Standalone Own Damage Insurance
-
-Provides protection for your own vehicle while third-party coverage is purchased separately.
-
-**Suitable For:** Vehicle owners seeking customized coverage.
-
-## What Does Motor Insurance Cover?
-
-Coverage varies by insurer, but common benefits include:
-
-**Accident Damage:** Repair or replacement costs.
-
-**Theft Protection:** Compensation if vehicle is stolen.
-
-**Fire Damage:** Protection against fire-related losses.
-
-### Natural Disasters
-
-Coverage for floods, storms, earthquakes, and similar events.
-
-**Third-Party Liability:** Legal liabilities arising from accidents.
-
-## What Is Usually Not Covered?
-
-**Driving Without Valid License:** Claims may be rejected.
-
-**Drunk Driving:** Most policies exclude such situations.
-
-**Normal Wear and Tear:** Routine deterioration is generally not covered.
-
-**Mechanical Breakdown:** Unless specifically covered through add-ons.
-
-**Motor Insurance Add-Ons:** Add-ons enhance coverage.
-
-**Zero Depreciation Cover:** Reduces depreciation deductions during claims.
-
-**Engine Protection:** Covers engine-related damage under specified conditions.
-
-**Roadside Assistance:** Provides emergency support.
-
-### Return to Invoice Cover
-
-May compensate based on invoice value under specific circumstances.
-
-## How Motor Insurance Premium Is Calculated
-
-Factors include:
-
-**Vehicle Type:** Car, bike, commercial vehicle, etc.
-
-### Vehicle Age
-
-Older vehicles may have different premium structures.
-
-**Engine Capacity:** Higher engine capacity can affect premiums.
-
-**Location:** Geographic area influences risk assessment.
-
-**Claim History:** Claim-free records may reduce premiums.
-
-## What Is No Claim Bonus (NCB)?
-
-NCB is a reward for not making claims during a policy year.
-
-Benefits include:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Premium discounts</span></li><li><span class="ico"></span><span>Long-term savings</span></li><li><span class="ico"></span><span>Encouragement for safe driving</span></li></ul>
-
-## Example of No Claim Bonus
-
-Year 1: No claims made
-
-Year 2:
-
-Eligible for NCB discount at renewal according to insurer rules.
-
-## How to File a Motor Insurance Claim
-
-## Step 1: Inform Insurer
-
-Report the incident immediately.
-
-## Step 2: Document Damage
-
-Take photos and gather evidence.
-
-## Step 3: File Claim Request
-
-Submit required details.
-
-## Step 4: Vehicle Inspection
-
-Insurer may appoint a surveyor.
-
-## Step 5: Claim Settlement
-
-Approved claims are settled according to policy terms.
-
-### Cashless vs Reimbursement Claims
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>Cashless</th><th>Reimbursement</th></tr></thead><tbody><tr><td>Payment Method</td><td>Insurer pays garage directly</td><td>Owner pays first</td></tr><tr><td>Network Garage Required</td><td>Yes</td><td>No</td></tr><tr><td>Convenience</td><td>Higher</td><td>Moderate</td></tr></tbody></table></div>
-
-## Benefits of Motor Insurance
-
-**Financial Security:** Reduces out-of-pocket expenses.
-
-**Legal Compliance:** Meets insurance requirements.
-
-**Protection Against Major Losses:** Useful in accidents and theft.
-
-**Peace of Mind:** Supports confident vehicle ownership.
-
-## Common Mistakes to Avoid
-
-**Buying Only Based on Price:** Coverage quality matters.
-
-**Ignoring Add-Ons:** Some add-ons provide valuable protection.
-
-**Delaying Renewal:** Can result in coverage gaps.
-
-**Not Reading Policy Terms:** Understanding exclusions is important.
-
-## Tips for Choosing the Right Motor Insurance
-
-**Compare Coverage:** Evaluate benefits, not just premiums.
-
-**Check Network Garages:** Large networks improve convenience.
-
-**Consider Zero Depreciation Cover:** Especially for newer vehicles.
-
-**Review Claim Service Quality:** Efficient claim processing is valuable.
-
-### Who Needs Comprehensive Insurance?
-
-<ul class="check-list good"><li><span class="ico"></span><span>New vehicle owners</span></li><li><span class="ico"></span><span>High-value vehicle owners</span></li><li><span class="ico"></span><span>Frequent drivers</span></li><li><span class="ico"></span><span>Urban vehicle users</span></li></ul>
+*This is general information, not a policy recommendation. Motor policy coverage, exclusions, deductibles and claim procedures differ. Read the current policy wording before purchasing or renewing.*

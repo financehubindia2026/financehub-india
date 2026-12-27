@@ -95,5 +95,5 @@ export function updateHomepage(articles) {
     renderHomeSidebarWidgets(articles, alreadyShown)
   );
 
-  fs.writeFileSync(PATHS.indexHtml, html, "utf8");
+  fs.writeFileSync(PATHS.indexHtml, html.replace(/[ \t]+$/gm, ""), "utf8");
 }

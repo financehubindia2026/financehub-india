@@ -1,567 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://financehub-india.vercel.app/</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/about.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/disclaimer.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/privacy-policy.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/terms-of-use.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/archive/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-upi-and-how-it-works.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-share-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-recurring-deposit-rd.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-market-volatility-stock-market.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-ipo-how-to-invest-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-intraday-trading-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-insurance-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-fixed-deposit-fd.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-financial-planning.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-dividend-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-demat-account-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-is-banking-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-are-index-funds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/what-are-blue-chip-stocks-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/types-of-stocks-india-large-mid-small-cap.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/types-of-bank-accounts-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/term-insurance-explained-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/technical-analysis-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/tax-saving-mistakes-to-avoid.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/tax-saving-india-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/tax-saving-freelancers-self-employed.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/tax-planning-checklist-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/stock-market-vs-share-market-difference.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/stock-market-index-nifty-sensex.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/smart-financial-goals-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/sip-vs-lump-sum-investment.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/section-80d-health-insurance-tax-benefits.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/section-80c-tax-saving-investments.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/retirement-planning-india-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/portfolio-diversification-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/personal-finance-for-beginners-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/personal-budget-guide.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/old-tax-regime-vs-new-tax-regime.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/nps-tax-benefits-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/neft-vs-rtgs-vs-imps-vs-upi.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/mutual-funds-for-beginners-complete-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/mutual-fund-taxation-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/mutual-fund-investment-mistakes.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/motor-insurance-india-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/money-management-rules.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/manage-finances-during-inflation.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/long-term-investing-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/life-insurance-vs-term-insurance.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/large-cap-vs-mid-cap-vs-small-cap-funds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/internet-banking-vs-mobile-banking.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/insurance-mistakes-to-avoid-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/insurance-claim-process-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/improve-financial-health.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/hybrid-mutual-funds-explained.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-start-investing-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-start-a-sip-in-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-save-tax-on-salary-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-open-bank-account-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-improve-cibil-score.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-to-choose-best-mutual-fund.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-mutual-fund-nav-works.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/how-much-invest-in-sip-every-month.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/health-insurance-india-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/growth-vs-idcw-mutual-funds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/goal-based-investing-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/fundamental-analysis-stock-market-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/flexi-cap-funds-explained.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/financial-mistakes-to-avoid-20s-30s.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/financial-goals-by-age.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/family-financial-planning-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/equity-vs-debt-mutual-funds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/emergency-fund-planning-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/elss-vs-ppf-tax-saving-investment.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/elss-mutual-funds-tax-saving-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/direct-vs-regular-mutual-funds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/debt-management-strategies.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/debt-free-living-guide.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/build-wealth-from-scratch-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/best-tax-saving-investments-salaried-employees.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/best-saving-habits.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/best-mutual-funds-for-beginners-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/best-family-health-insurance-india.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/banking-safety-tips-online-banking-upi-frauds.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/annual-financial-planning-review-checklist.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/articles/50-30-20-budget-rule.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/mutual-funds.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/stock-market.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/tax-saving.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/banking.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/personal-finance.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/financial-planning.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/category/insurance.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financehub-india.vercel.app/archive/2026.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
+<url><loc>https://financehub-india.vercel.app/</loc></url>
+<url><loc>https://financehub-india.vercel.app/about</loc></url>
+<url><loc>https://financehub-india.vercel.app/articles/50-30-20-budget-rule</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/annual-financial-planning-review-checklist</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/banking-safety-tips-online-banking-upi-frauds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/best-family-health-insurance-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/best-saving-habits</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/best-tax-saving-investments-salaried-employees</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/build-wealth-from-scratch-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/debt-management-strategies</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/direct-vs-regular-mutual-funds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/elss-mutual-funds-tax-saving-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/elss-vs-ppf-tax-saving-investment</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/emergency-fund-planning-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/equity-vs-debt-mutual-funds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/family-financial-planning-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/financial-goals-by-age</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/financial-mistakes-to-avoid-20s-30s</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/flexi-cap-funds-explained</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/fundamental-analysis-stock-market-india</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/goal-based-investing-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/growth-vs-idcw-mutual-funds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/health-insurance-india-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-mutual-fund-nav-works</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-to-choose-best-mutual-fund</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-to-improve-cibil-score</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-to-open-bank-account-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-to-start-a-sip-in-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/how-to-start-investing-stock-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/hybrid-mutual-funds-explained</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/improve-financial-health</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/insurance-claim-process-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/insurance-mistakes-to-avoid-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/internet-banking-vs-mobile-banking</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/large-cap-vs-mid-cap-vs-small-cap-funds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/life-insurance-vs-term-insurance</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/long-term-investing-stock-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/manage-finances-during-inflation</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/money-management-rules</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/motor-insurance-india-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/mutual-fund-investment-mistakes</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/mutual-fund-taxation-india</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/mutual-funds-for-beginners-complete-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/neft-vs-rtgs-vs-imps-vs-upi</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/nps-tax-benefits-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/old-tax-regime-vs-new-tax-regime</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/personal-budget-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/personal-finance-for-beginners-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/portfolio-diversification-stock-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/retirement-planning-india-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/section-80d-health-insurance-tax-benefits</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/sip-vs-lump-sum-investment</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/smart-financial-goals-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/stock-market-index-nifty-sensex</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/tax-planning-checklist-india</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/tax-saving-freelancers-self-employed</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/tax-saving-india-guide</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/tax-saving-mistakes-to-avoid</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/technical-analysis-stock-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/term-insurance-explained-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/types-of-bank-accounts-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/types-of-stocks-india-large-mid-small-cap</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-are-blue-chip-stocks-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-are-index-funds</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-banking-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-demat-account-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-dividend-stock-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-financial-planning</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-fixed-deposit-fd</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-insurance-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-intraday-trading-india</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-ipo-how-to-invest-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-market-volatility-stock-market</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-recurring-deposit-rd</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-share-market-india</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/articles/what-is-upi-and-how-it-works</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://financehub-india.vercel.app/category/banking</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/financial-planning</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/insurance</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/mutual-funds</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/personal-finance</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/stock-market</loc></url>
+<url><loc>https://financehub-india.vercel.app/category/tax-saving</loc></url>
+<url><loc>https://financehub-india.vercel.app/disclaimer</loc></url>
+<url><loc>https://financehub-india.vercel.app/guides</loc></url>
+<url><loc>https://financehub-india.vercel.app/privacy-policy</loc></url>
+<url><loc>https://financehub-india.vercel.app/terms-of-use</loc></url>
 </urlset>

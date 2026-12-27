@@ -11,9 +11,9 @@ tags:
   - Retirement Investments
   - Pension Planning
   - Long-Term Wealth Creation
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: No. Early planning provides the greatest benefits.
 ---
 <p class="lead">Retirement is one of the most important financial goals in life. Unlike other goals, retirement is unavoidable. One day, active income from employment or business may stop, but expenses will continue. Unfortunately, many people delay retirement planning because it feels distant. The result is often insufficient savings, financial stress, and dependence on others during retirement years. The good news is that retirement planning becomes easier when started early. This guide explains retirement planning, how much money you may need, and strategies to build a strong retirement corpus in India in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>Roughly 65.7 lakh new SIPs were registered in a single month (March 2026) even as markets fell sharply — a sign of how automatic, regular investing keeps going regardless of short-term news.</p><span class="fact-source">Source: AMFI Monthly Data, March 2026</span></div></div>
 
 ## What Is Retirement Planning?
 
@@ -285,3 +283,21 @@ Especially:
 <ul class="check-list good"><li><span class="ico"></span><span>Young professionals</span></li><li><span class="ico"></span><span>Salaried employees</span></li><li><span class="ico"></span><span>Freelancers</span></li><li><span class="ico"></span><span>Business owners</span></li><li><span class="ico"></span><span>Families</span></li></ul>
 
 The earlier you start, the easier the journey becomes.
+
+## Estimate Retirement Needs With Scenarios
+
+Start with today's essential and discretionary monthly expenses, then separate costs likely to change after work stops: commuting may fall, while healthcare or support for family members may rise. Apply an inflation assumption to future costs, but test more than one scenario. A single corpus number is not reliable without assumptions about retirement age, life expectancy, returns, taxes, fees and other income sources.
+
+List likely sources separately—EPF, NPS, other pension benefits, annuities, deposits, mutual funds, rental income and any post-retirement work. Check each scheme's current rules for contribution, vesting, partial withdrawal, exit, annuity and tax treatment. NPS exit rules can change and differ by subscriber category and scheme; consult the current PFRDA rules and your CRA rather than relying on an old percentage in a blog post.
+
+### Reduce Sequence and Liquidity Risk
+
+As retirement approaches, plan how several years of essential spending will be funded without having to sell volatile assets during a market decline. Review health cover, nominations, debt, dependants and estate documents. Retirement planning is personal; this guide is educational, not an individual investment recommendation.
+
+## Sources and Official References
+
+- [PFRDA – NPS Exit and Withdrawal FAQs (updated March 2026)](https://pfrda.org.in/documents/33652/676426/Exits%2Band%2BWithdrawals%2Bunder%2BNPS%2Bfor%2BAll%2BCitizen%2BModel%2B%281%29.pdf)
+- [PFRDA – NPS All Citizen Model](https://www.pfrda.org.in/en/schemes/national-pension-system/nps-for-all-citizen-models)
+- [RBI – Financial Education Guide](https://www.rbi.org.in/financialeducation/content/guidE310113_F.pdf)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

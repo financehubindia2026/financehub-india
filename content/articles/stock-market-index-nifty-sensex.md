@@ -11,9 +11,9 @@ tags:
   - NSE Index
   - BSE Index
   - Beginner Investing Guide
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -29,180 +29,52 @@ faqs:
   - question: Can I invest in index?
     answer: Yes, through index funds or ETFs.
 ---
-<p class="lead">When you hear news like: “Nifty rises 200 points” “Sensex falls sharply” it refers to the overall performance of the stock market. But how do we measure an entire market using just a number? That is where a stock market index comes in. This guide explains what a stock market index is and how India’s major indices—Nifty 50 and Sensex—work in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>SIP assets now represent about 1 in every 5 rupees held across the entire Indian mutual fund industry.</p><span class="fact-source">Source: AMFI Monthly Data, March 2026</span></div></div>
+<p class="lead">A stock-market index tracks the performance of a selected group of securities using a published methodology. In India, Nifty 50 and BSE SENSEX are widely followed equity benchmarks. They summarise the movement of their constituents; they do not represent every listed company or guarantee that an individual portfolio will earn the same return.</p>
 
-## What Is a Stock Market Index?
+## What is a stock-market index?
 
-A stock market index is:
+An index combines the prices or market values of selected securities into one calculated level. The index provider defines the eligible universe, selection rules, weighting method, corporate-action adjustments and review schedule. Different indices can therefore show different performance even during the same market session.
 
-## A statistical measure that shows the overall performance of a group of selected stocks
+## Nifty 50
 
-### Simple Meaning
+Nifty 50 is an NSE index designed to represent 50 large, liquid companies across sectors. It is calculated using a free-float market-capitalisation methodology. Free float broadly refers to shares available for public trading rather than strategic holdings that are not ordinarily available to the market.
 
-An index tells you whether the market is going up or down.
+Official index details and the current constituent list are published by NSE Indices. Constituents and weights can change during periodic reviews.
 
-## Why Stock Market Index Is Important
+## BSE SENSEX
 
-## 1\. Market Indicator
+BSE SENSEX is a benchmark index designed to measure the performance of 30 established and liquid companies listed on BSE. Its weighting uses a float-adjusted market-capitalisation methodology. The index provider publishes the current constituents, weights and methodology.
 
-Shows overall market direction.
+## How a free-float weighted index moves
 
-## 2\. Benchmark
+In a free-float market-cap-weighted index, companies with larger free-float market values generally have greater weights. A price movement in a heavily weighted constituent can therefore have a larger effect on the index than the same percentage movement in a smaller-weighted constituent.
 
-Used to compare mutual fund performance.
+An index can rise even when many constituents fall if a few heavily weighted companies rise enough. Likewise, a small number of large declines can pull an index down even if many smaller constituents rise.
 
-## 3\. Investor Sentiment
+## Price return versus total return
 
-Reflects confidence or fear in the market.
+A price-return index reflects price changes in its constituents. A total-return index also accounts for reinvested dividend income according to its methodology. When comparing an index fund with a benchmark, check whether both figures use the same return type; comparing a fund's total return with an index price return can be misleading.
 
-## 4\. Economic Health
+## Why investors follow indices
 
-Indicates strength of the economy.
+- To understand broad market direction.
+- To compare a portfolio with a relevant benchmark.
+- To measure the performance of a sector or market segment.
+- To provide the basis for index funds and exchange-traded funds.
 
-## Major Stock Market Indices in India
+## Limitations
 
-India has two main indices:
+An index is not the whole market. It may exclude smaller companies, certain sectors or securities that do not meet its rules. Index concentration can also be high: a few large constituents may account for a significant share of the weight. An index level does not measure the financial health of every company or the return of every investor.
 
--   Nifty 50
--   BSE Sensex
+## Index fund and ETF connection
 
-## What Is Nifty 50?
+An index fund or ETF aims to track a selected index, but its return can differ because of expenses, tracking difference, cash holdings, portfolio changes and trading costs. An index investment still carries market risk and can lose value.
 
-### Meaning
+## Official references
 
-Nifty 50 represents the top 50 companies listed on the: NSE
+- <a href="https://www.niftyindices.com/indices/equity/broad-based-indices/nifty--50" target="_blank" rel="noopener noreferrer">NSE Indices — Nifty 50 index information</a>
+- <a href="https://www.bseindices.com/indices-details/code/16" target="_blank" rel="noopener noreferrer">BSE Indices — SENSEX details</a>
+- <a href="https://www.bseindices.com/resource-centre" target="_blank" rel="noopener noreferrer">BSE Indices — Index concepts and methodology</a>
 
-### Features
-
-<ul class="check-list good"><li><span class="ico"></span><span>Diversified across sectors ✔ Includes large companies ✔ Widely tracked index</span></li></ul>
-
-### Examples of Companies
-
--   Banking
--   IT
--   FMCG
--   Energy
-
-## What Is Sensex?
-
-### Meaning
-
-Sensex represents the top 30 companies listed on: BSE
-
-### Features
-
-<ul class="check-list good"><li><span class="ico"></span><span>Oldest index in India ✔ Represents major large-cap companies ✔ Broad market indicator</span></li></ul>
-
-### Nifty vs Sensex
-
-<div class="table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>Nifty 50</th><th>Sensex</th></tr></thead><tbody><tr><td>Exchange</td><td>NSE</td><td>BSE</td></tr><tr><td>Number of Stocks</td><td>50</td><td>30</td></tr><tr><td>Coverage</td><td>Wider</td><td>Narrower</td></tr><tr><td>Popularity</td><td>Very High</td><td>Very High</td></tr></tbody></table></div>
-
-## How Stock Market Index Is Calculated
-
-Indexes are calculated using:
-
-### Free-float market capitalization
-
-This means:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Only publicly available shares are considered ✔ Larger companies have more weight</span></li></ul>
-
-## How Index Moves Up or Down
-
-### Index Goes Up When:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Major companies perform well ✔ Positive economic news ✔ High investor confidence</span></li></ul>
-
-### Index Goes Down When:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Companies perform poorly ✔ Economic slowdown ✔ Global uncertainty</span></li></ul>
-
-## Example of Index Movement
-
-If large companies like:
-
--   Banks
--   IT firms
--   Energy companies
-
-perform well:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Index rises</span></li></ul>
-
-If they fall:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Index drops</span></li></ul>
-
-## Why Investors Follow Index
-
-## 1\. Market Overview
-
-Quick snapshot of entire market.
-
-## 2\. Investment Benchmark
-
-Compare fund performance with index.
-
-## 3\. Passive Investing
-
-Index funds track Nifty or Sensex.
-
-### Index Funds
-
-Index funds are mutual funds that:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Replicate Nifty or Sensex ✔ Offer low-cost investing ✔ Provide market returns</span></li></ul>
-
-## Advantages of Stock Market Index
-
-## 1\. Simple Market Tracking
-
-Easy to understand overall market trend.
-
-## 2\. Diversified Representation
-
-Includes multiple sectors.
-
-## 3\. Basis for ETFs
-
-Many investment products depend on indices.
-
-### Limitations of Index
-
-## 1\. Not All Stocks Included
-
-Only selected companies are part of index.
-
-## 2\. Weighted Bias
-
-Large companies have more influence.
-
-## 3\. Does Not Predict Future
-
-Only reflects past and current performance.
-
-## Common Mistakes
-
-## 1\. Thinking Index = Entire Market
-
-It only represents selected companies.
-
-## 2\. Overreacting to Daily Changes
-
-Short-term movements are normal.
-
-## 3\. Ignoring Long-Term Trend
-
-Focus on long-term direction.
-
-### Who Should Understand Index?
-
-<ul class="check-list good"><li><span class="ico"></span><span>Beginners ✔ Long-term investors ✔ Mutual fund investors ✔ Traders</span></li></ul>
-
-### Beginner Strategy Insight
-
-Instead of tracking every stock:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Follow Nifty or Sensex ✔ Invest in index funds ✔ Build diversified portfolio</span></li></ul>
+*This article explains index construction and use. It is not a recommendation to invest in an index or any constituent.*

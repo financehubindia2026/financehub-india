@@ -14,7 +14,7 @@ export function generateSearchIndex(articles) {
   const index = articles.map((a) => ({
     title: a.title,
     description: a.description,
-    url: a.url,
+    url: a.url.replace(/\.html$/, ""),
     tags: a.tags,
     category: a.category.name,
     excerpt: excerpt(a.bodyHtml),

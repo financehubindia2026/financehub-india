@@ -20,14 +20,14 @@ function rfc822(dateStr) {
 
 export function generateRss(articles) {
   const items = articles.slice(0, RSS_ITEM_COUNT);
-  const now = new Date().toUTCString();
+  const now = rfc822(articles.map(a => a.updated || a.date).sort().at(-1));
 
   const itemsXml = items
     .map(
       (a) => `  <item>
     <title>${escapeXml(a.title)}</title>
-    <link>${SITE_URL}${a.url}</link>
-    <guid isPermaLink="true">${SITE_URL}${a.url}</guid>
+    <link>${SITE_URL}${a.url.replace(/\.html$/, "")}</link>
+    <guid isPermaLink="true">${SITE_URL}${a.url.replace(/\.html$/, "")}</guid>
     <description>${escapeXml(a.description)}</description>
     <category>${escapeXml(a.category.name)}</category>
     <pubDate>${rfc822(a.date)}</pubDate>
@@ -40,7 +40,7 @@ export function generateRss(articles) {
 <channel>
   <title>${SITE_NAME}</title>
   <link>${SITE_URL}/</link>
-  <description>Personal finance guides, market data, and calculators for Indian investors.</description>
+  <description>Personal finance guides and calculators for Indian investors.</description>
   <language>en-in</language>
   <lastBuildDate>${now}</lastBuildDate>
 ${itemsXml}

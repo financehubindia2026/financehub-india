@@ -183,9 +183,9 @@ async function main() {
   // -------------------------------------------------------------------------
   // Step 13: Sitemap
   // -------------------------------------------------------------------------
-  generateSitemap({ articles, categories, tags, archiveIndex });
+  const urlCount = generateSitemap({ articles, categories });
   manifest.push(path.relative(ROOT, PATHS.sitemap));
-  log(`  Step 13  sitemap.xml regenerated (${articles.length + categories.length + tags.length + archiveIndex.length + 6} URLs)`);
+  log(`  Step 13  sitemap.xml regenerated (${urlCount} URLs)`);
 
   // -------------------------------------------------------------------------
   // Step 14: robots.txt

@@ -12,6 +12,7 @@ export function validateArticles(articles) {
   const errors = [];
   const warnings = [];
 
+  const publishedSlugs = new Set(articles.map(a => a.slug));
   const seenSlugs = new Map();
   const seenTitles = new Map();
 
@@ -65,6 +66,11 @@ export function validateArticles(articles) {
     while ((m = linkRe.exec(a.bodyHtml)) !== null) {
       const href = m[1];
       if (href.startsWith("/") && !href.startsWith("//")) {
+        const articlePath = href.split(/[?#]/)[0].match(/^\/articles\/([a-z0-9-]+)(?:\.html)?\/?$/);
+        if (articlePath) {
+          if (!publishedSlugs.has(articlePath[1])) errors.push(`${where}: missing article "${href}"`);
+          continue;
+        }
         const resolved = resolveSitePath(href);
         if (resolved && !fs.existsSync(resolved)) {
           warnings.push(`${where}: possibly broken internal link "${href}"`);

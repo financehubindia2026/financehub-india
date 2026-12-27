@@ -65,6 +65,216 @@
       "source": "/articles/how-to-create-a-monthly-budget.html",
       "destination": "/articles/personal-budget-guide",
       "permanent": true
+    },
+    {
+      "source": "/articles/how-to-save-tax-on-salary-india",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/articles/how-to-save-tax-on-salary-india.html",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/articles/section-80c-tax-saving-investments",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/articles/section-80c-tax-saving-investments.html",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/articles/how-much-invest-in-sip-every-month",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/articles/how-much-invest-in-sip-every-month.html",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/articles/best-mutual-funds-for-beginners-india",
+      "destination": "/articles/mutual-funds-for-beginners-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/articles/best-mutual-funds-for-beginners-india.html",
+      "destination": "/articles/mutual-funds-for-beginners-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/articles/debt-free-living-guide",
+      "destination": "/articles/debt-management-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/articles/debt-free-living-guide.html",
+      "destination": "/articles/debt-management-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/articles/stock-market-vs-share-market-difference",
+      "destination": "/articles/what-is-share-market-india",
+      "permanent": true
+    },
+    {
+      "source": "/articles/stock-market-vs-share-market-difference.html",
+      "destination": "/articles/what-is-share-market-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/80c-deduction",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/best-mutual-funds-for-beginners",
+      "destination": "/articles/mutual-funds-for-beginners-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/tag/best-sip-funds",
+      "destination": "/articles/mutual-funds-for-beginners-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/tag/best-tax-saving-options",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/credit-card-debt",
+      "destination": "/articles/debt-management-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/tag/debt-free-living",
+      "destination": "/articles/debt-management-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/tag/elss",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/epf",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/equity-market-guide",
+      "destination": "/articles/what-is-share-market-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/how-much-should-you-invest-in-sip",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/how-to-save-tax-on-salary",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/income-tax-comparison",
+      "destination": "/articles/old-tax-regime-vs-new-tax-regime",
+      "permanent": true
+    },
+    {
+      "source": "/tag/income-tax-deduction-india",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/income-tax-rules-2026",
+      "destination": "/articles/old-tax-regime-vs-new-tax-regime",
+      "permanent": true
+    },
+    {
+      "source": "/tag/loan-repayment",
+      "destination": "/articles/debt-management-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/tag/monthly-sip-investment",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/mutual-fund-categories",
+      "destination": "/articles/mutual-funds-for-beginners-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/tag/mutual-fund-sip",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/new-tax-regime-india",
+      "destination": "/articles/old-tax-regime-vs-new-tax-regime",
+      "permanent": true
+    },
+    {
+      "source": "/tag/nps",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/old-tax-regime-vs-new-tax-regime",
+      "destination": "/articles/old-tax-regime-vs-new-tax-regime",
+      "permanent": true
+    },
+    {
+      "source": "/tag/ppf",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/salary-tax-guide",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/salary-tax-saving",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/share-market-meaning",
+      "destination": "/articles/what-is-share-market-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/sip-amount-calculator",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/sip-planning",
+      "destination": "/articles/how-to-start-a-sip-in-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/stock-market-vs-share-market",
+      "destination": "/articles/what-is-share-market-india",
+      "permanent": true
+    },
+    {
+      "source": "/tag/tax-planning-guide",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
+    },
+    {
+      "source": "/tag/tax-saving-investments-for-salaried-employees",
+      "destination": "/articles/best-tax-saving-investments-salaried-employees",
+      "permanent": true
     }
   ],
   "cleanUrls": true,

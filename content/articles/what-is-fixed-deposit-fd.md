@@ -11,9 +11,9 @@ tags:
   - Fixed Deposit Risks
   - Safe Investments India
   - Deposit Schemes
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: Returns are determined according to the agreed terms and conditions of the FD at the time of investment.
 ---
 <p class="lead">A Fixed Deposit (FD) is one of the most popular savings and investment options in India. For decades, individuals have used FDs to preserve capital, earn predictable returns, and achieve short- to medium-term financial goals. Unlike market-linked investments such as stocks or mutual funds, FDs are generally known for their stability and simplicity. This makes them particularly attractive to conservative investors, retirees, and individuals seeking predictable returns. This guide explains what a Fixed Deposit is, how it works, its benefits, risks, and key considerations in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI crossed 200 billion transactions in FY 2025-26, with volume growth of around 30% for the year, according to the RBI’s Annual Report.</p><span class="fact-source">Source: RBI Annual Report 2025-26</span></div></div>
 
 ## What Is a Fixed Deposit?
 
@@ -258,3 +256,20 @@ Instead of investing all money in one FD:
 ## Fixed Deposit Checklist
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Define financial goal</span></li><li><span class="ico"></span><span>Determine investment amount</span></li><li><span class="ico"></span><span>Choose suitable tenure</span></li><li><span class="ico"></span><span>Compare available options</span></li><li><span class="ico"></span><span>Understand withdrawal rules</span></li><li><span class="ico"></span><span>Review tax implications</span></li><li><span class="ico"></span><span>Maintain emergency liquidity</span></li><li><span class="ico"></span><span>Track maturity dates</span></li></ul>
+
+## Deposit Insurance, Premature Withdrawal and Tax
+
+Eligible fixed deposits are included in DICGC deposit insurance, but the cover is capped at ₹5 lakh per depositor per insured bank, including principal and interest, for deposits held in the same right and capacity. Deposits across branches of that bank are aggregated. Do not assume that splitting one balance among several FDs at the same bank increases the insurance limit.
+
+A bank's premature-withdrawal terms and penalty should be checked before booking. RBI's term-deposit FAQ explains that early repayment is subject to the contract and the bank's disclosed policy; interest may be recalculated and a penalty may apply. Tax on FD interest and any tax deducted at source are separate matters: TDS is a collection mechanism, not necessarily the final tax liability. Check the current tax-year rules and include interest from all relevant deposits when filing.
+
+### Compare the Effective Return
+
+Compare the post-tax return with inflation, not just the advertised rate. Check compounding frequency, payout option, tenure, callable/non-callable terms, renewal rate and the amount you may need before maturity.
+
+## Sources and Official References
+
+- [DICGC – Frequently Asked Questions](https://www.dicgc.org.in/FAQs)
+- [RBI – Term Deposit FAQs](https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=325)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

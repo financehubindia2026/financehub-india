@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vercel dev",
-    "build": "node theme/build.mjs",
+    "build": "npm run publish:force && npm run check:generated && node theme/build.mjs && npm run check:site",
     "build:partials": "node scripts/build-partials.js",
     "build:partials:check": "node scripts/build-partials.js --check",
     "new:article": "node scripts/new-article.js",
@@ -17,7 +17,8 @@
     "clean": "node scripts/clean.js",
     "start": "vercel dev",
     "deploy": "vercel --prod",
-    "check:site": "node theme/check.mjs"
+    "check:site": "node theme/check.mjs",
+    "check:generated": "node scripts/check-generated.js"
   },
   "engines": {
     "node": ">=18.x"

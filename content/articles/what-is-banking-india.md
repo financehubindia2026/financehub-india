@@ -11,9 +11,9 @@ tags:
   - Commercial Banks
   - RBI
   - Financial System India
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
@@ -30,8 +30,6 @@ faqs:
     answer: Banking supports personal finance, business growth, and economic development.
 ---
 <p class="lead">Banking is an essential part of modern life. Whether you receive a salary, save money, transfer funds, apply for a loan, or make digital payments, you interact with the banking system regularly. Banks play a critical role in the economy by safeguarding deposits, providing credit, facilitating payments, and supporting economic growth. India has one of the largest and most sophisticated banking systems in the world, serving millions of individuals and businesses through branches, ATMs, mobile banking, and digital platforms. This guide explains what banking is, how the Indian banking system works, and why it is important in 2026.</p>
-
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>UPI crossed 200 billion transactions in FY 2025-26, with volume growth of around 30% for the year, according to the RBI’s Annual Report.</p><span class="fact-source">Source: RBI Annual Report 2025-26</span></div></div>
 
 ## What Is Banking?
 
@@ -264,3 +262,19 @@ Can lead to missed errors or fraud.
 ## Banking Checklist for Beginners
 
 <ul class="check-list todo"><li><span class="ico"></span><span>Open a savings account</span></li><li><span class="ico"></span><span>Register for internet banking</span></li><li><span class="ico"></span><span>Activate mobile banking</span></li><li><span class="ico"></span><span>Update nominee details</span></li><li><span class="ico"></span><span>Monitor transactions regularly</span></li><li><span class="ico"></span><span>Maintain emergency savings</span></li><li><span class="ico"></span><span>Use digital payments safely</span></li><li><span class="ico"></span><span>Understand account charges</span></li></ul>
+
+## What Deposit Insurance Does—and Does Not—Mean
+
+DICGC covers eligible savings, current, fixed and recurring deposits up to ₹5 lakh per depositor per bank, including principal and interest, subject to the same-right-and-same-capacity rules. Deposits in multiple branches of the same bank are aggregated; separate banks have separate limits. This protection is not unlimited and does not cover mutual funds, shares, bonds or deposits excluded under the DICGC rules.
+
+## How to Resolve a Banking Complaint
+
+First raise the issue with the bank through its official branch, app, website or grievance channel and keep the complaint reference. If the complaint is not resolved satisfactorily within the applicable period or is rejected, check the RBI Integrated Ombudsman Scheme and current eligibility before escalating through RBI's complaint portal. Never pay a third party who claims it can guarantee a bank complaint outcome.
+
+## Sources and Official References
+
+- [DICGC – Frequently Asked Questions](https://www.dicgc.org.in/FAQs)
+- [RBI – Financial Awareness Messages](https://rbi.org.in/commonman/images/FAME202426022024.pdf)
+- [RBI – Complaint Management System](https://cms.rbi.org.in/)
+
+*Sources are provided for readers to verify current rules. Product terms and regulatory requirements can change; check the latest official information before acting.*

@@ -11,9 +11,9 @@ tags:
   - Financial Planning
   - Tax Deductions Guide
   - Income Tax Errors
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-10
 featured: false
 image:
 coverAlt:
@@ -29,241 +29,99 @@ faqs:
   - question: How often should tax planning be reviewed?
     answer: At least once every financial year.
 ---
-<p class="lead">Tax planning is an important part of personal finance, yet many individuals make costly mistakes that reduce tax efficiency and negatively impact long-term financial goals. Some taxpayers invest blindly at the end of the financial year, while others fail to claim eligible deductions or choose unsuitable tax-saving products. The good news is that most tax-saving mistakes can be avoided with proper planning and awareness. This guide highlights the most common tax-saving mistakes in India and how to avoid them in 2026.</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>Under the new tax regime for FY 2026-27, income up to ₹12 lakh can be effectively tax-free thanks to the Section 87A rebate — and up to ₹12.75 lakh for salaried taxpayers after the standard deduction.</p><span class="fact-source">Source: Union Budget 2026 / Income Tax Department</span></div></div>
+<p class="lead">Tax-planning errors often happen because people focus on a deduction headline instead of the full tax calculation. The applicable tax year, tax regime, source of income, payment evidence and statutory conditions all matter. This guide covers practical mistakes to avoid when organising your Indian income-tax affairs.</p>
 
-## Why Tax Planning Matters
+<div class="fact-callout"><span class="fact-icon">ℹ️</span><div class="fact-body"><span class="fact-label">Which tax law applies?</span><p>For income earned from 1 April 2025 to 31 March 2026 (AY 2026–27), the Income-tax Act, 1961 continues to apply. For income earned from 1 April 2026 to 31 March 2027 (Tax Year 2026–27), use the Income-tax Act, 2025. The old Act still governs earlier tax years and related proceedings. Check the applicable year and regime before using a deduction or rate.</p><span class="fact-source"><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department: new Act transition FAQs</a> · <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Official tax calculator guidance</a></span></div></div>
 
-Effective tax planning helps:
+## 1. Using the wrong tax year or Act
 
-<ul class="check-list good"><li><span class="ico"></span><span>Reduce tax liability legally</span></li><li><span class="ico"></span><span>Improve cash flow</span></li><li><span class="ico"></span><span>Increase savings</span></li><li><span class="ico"></span><span>Build long-term wealth</span></li><li><span class="ico"></span><span>Support financial goals</span></li></ul>
+A return for AY 2026–27 relates to income earned in FY 2025–26 and is governed by the Income-tax Act, 1961. Income earned from 1 April 2026 is Tax Year 2026–27 under the Income-tax Act, 2025. The new Act uses different section numbering. Mixing an old section reference with a new tax year can lead to an incorrect claim.
 
-Without planning, taxpayers may miss valuable opportunities.
+**Better approach:** write the income period at the top of your tax worksheet and use the official calculator with the correct Act and year selected.
 
-## Mistake 1: Waiting Until the Last Minute
+## 2. Assuming the default regime permits every deduction
 
-This is perhaps the most common tax-saving mistake.
+The default concessional regime restricts many deductions. For Tax Year 2026–27, Section 202(2) of the new Act excludes most Chapter VIII deductions, with specified exceptions. For example, Section 123's ₹1.5 lakh specified-savings deduction and Section 126's health-insurance deduction are not available under Section 202(1). Certain employer NPS contributions under Section 124(1) and (2) are treated differently.
 
-Many people start tax planning in January, February, or March.
+**Better approach:** compare the actual tax under each regime, including deductions you can genuinely claim. Do not choose a regime based only on a single deduction.
 
-### Problems
+## 3. Treating a deduction limit as a guaranteed tax saving
 
--   Poor investment decisions
--   Limited time for research
--   Inadequate financial planning
+A ₹1.5 lakh deduction limit does not mean the taxpayer receives ₹1.5 lakh in cash or saves ₹1.5 lakh in tax. A deduction reduces eligible taxable income, and its value depends on the tax rate and the taxpayer's eligibility.
 
-### Better Approach
+**Better approach:** calculate the tax difference, not just the deduction amount.
 
-Start tax planning at the beginning of the financial year.
+## 4. Investing only because the financial year is ending
 
-## Mistake 2: Investing Only to Save Tax
+Last-minute purchases can create unsuitable insurance, long lock-ins or market exposure that does not match the goal.
 
-Many taxpayers choose investments solely because they provide deductions.
+**Better approach:** decide the purpose, time horizon, liquidity requirement and risk level first. Tax treatment is one factor, not the only factor.
 
-## Why It’s a Problem
+## 5. Ignoring the combined deduction ceiling
 
-An investment may save tax but may not suit your goals.
+Several eligible payments may share one aggregate ceiling. Under the new Act, Section 123 provides an aggregate limit of ₹1.5 lakh for specified payments listed in Schedule XV; it is not ₹1.5 lakh for every eligible product separately.
 
-### Better Approach
+**Better approach:** list all eligible contributions and calculate the remaining headroom before making another payment.
 
-Choose investments that support:
+## 6. Assuming all NPS contributions are treated the same
 
--   Wealth creation
--   Retirement planning
--   Family protection
--   Financial objectives
+Employer contributions and an individual's own contributions have different conditions. Under the new Act, Section 124(1) and (2) employer-contribution deductions are retained under Section 202(1), while the separate Section 124(3) own-contribution deduction is not one of the listed exceptions.
 
-## Mistake 3: Ignoring the New Tax Regime vs Old Tax Regime Comparison
+**Better approach:** identify who made the contribution and which subsection applies.
 
-Many taxpayers automatically choose one regime without comparing both options.
+## 7. Confusing insurance protection with tax relief
 
-## Why It’s Risky
+A health or life insurance product should be assessed for its protection, exclusions, waiting periods, premium sustainability and claim conditions. A deduction does not prove that a policy is suitable.
 
-The wrong choice may increase tax liability.
+**Better approach:** read the policy wording and compare cover before purchasing.
 
-### Better Approach
+## 8. Claiming unsupported business expenses
 
-Calculate taxes under both regimes every year.
+Freelancers and business owners sometimes claim personal spending as a business expense or use presumptive taxation without checking eligibility.
 
-## Mistake 4: Not Utilizing Section 80C Properly
+**Better approach:** retain invoices and evidence of business purpose. Verify whether the applicable presumptive scheme covers the activity and tax year.
 
-Many individuals fail to fully use available deductions.
+## 9. Forgetting advance tax and TDS reconciliation
 
-## Common Eligible Options
+TDS deducted by a client or employer may not cover the full liability. Missing advance-tax payments can create interest, and unreconciled TDS can delay or reduce a refund.
 
--   EPF
--   PPF
--   ELSS
--   Life Insurance
--   Eligible Home Loan Principal Repayment
+**Better approach:** estimate tax during the year, reconcile tax credits and keep challans.
 
-**Better Approach:** Plan investments throughout the year.
+## 10. Ignoring capital gains and investment income
 
-## Mistake 5: Ignoring Health Insurance Benefits
+Selling shares or mutual-fund units can create taxable capital gains. SIP instalments may have different acquisition dates and holding periods. IDCW distributions and interest income may also have tax consequences.
 
-Some taxpayers purchase health insurance but forget its tax benefits.
+**Better approach:** maintain purchase, redemption and dividend/distribution records and use the correct tax-year rules.
 
-### Benefits
+## 11. Failing to retain evidence
 
--   Healthcare protection
--   Tax-saving opportunities
+A deduction or expense should not be claimed merely because it appears in a spreadsheet. The taxpayer may need receipts, policy details, bank proof, contribution statements or other supporting records.
 
-**Better Approach:** Review health insurance deductions annually.
+**Better approach:** store documents securely by tax year and reconcile them before filing.
 
-### Mistake 6: Neglecting Retirement Planning
+## 12. Missing filing and compliance conditions
 
-Many individuals focus only on current tax savings.
+Some deductions have procedural conditions, and some options must be exercised by prescribed dates. Business/professional income can also affect how and when a regime option may be changed.
 
-## Why It’s a Problem
+**Better approach:** check the due date, return form, regime option and filing requirements for your circumstances.
 
-Retirement planning requires decades of preparation.
+## A practical pre-filing checklist
 
-### Better Approach
+- [ ] Confirm the income period and applicable Act.
+- [ ] Confirm the tax regime selected or the procedure to opt out.
+- [ ] Reconcile salary, business, interest, rent and investment income.
+- [ ] Reconcile TDS, advance tax and self-assessment tax.
+- [ ] Verify each deduction against its section, limit and payment condition.
+- [ ] Check capital gains and each mutual-fund SIP allotment.
+- [ ] Retain supporting documents.
+- [ ] Review the return computation before submitting and verify the e-filing acknowledgement.
 
-Include retirement-focused investments such as:
+## Official references
 
--   NPS
--   EPF
--   PPF
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department — new Act and tax-year transition</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/set-offcarry-forward-losses" target="_blank" rel="noopener noreferrer">Income Tax Department — Section 123 / Schedule XV FAQ</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments-faq" target="_blank" rel="noopener noreferrer">Income Tax Department — tax-payment and advance-tax FAQs</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Income Tax Department — official tax calculator</a>
 
-### Mistake 7: Poor Documentation
-
-Missing records can create difficulties during tax filing.
-
-### Important Documents
-
-<ul class="check-list good"><li><span class="ico"></span><span>Investment proofs</span></li><li><span class="ico"></span><span>Insurance receipts</span></li><li><span class="ico"></span><span>Bank statements</span></li><li><span class="ico"></span><span>Tax-related records</span></li></ul>
-
-**Better Approach:** Maintain organized records throughout the year.
-
-## Mistake 8: Choosing Wrong Investment Products
-
-Every investment is not suitable for every taxpayer.
-
-### Example
-
-A risk-averse investor may be uncomfortable with high-volatility investments.
-
-### Better Approach
-
-Match investments to:
-
--   Risk tolerance
--   Financial goals
--   Investment horizon
-
-### Mistake 9: Ignoring Inflation
-
-Some investors focus only on tax savings and safety.
-
-## Why It’s a Problem
-
-Inflation reduces purchasing power over time.
-
-**Better Approach:** Include growth-oriented investments where appropriate.
-
-### Mistake 10: Lack of Diversification
-
-Investing all tax-saving money into one product can increase risk.
-
-### Better Approach
-
-Diversify across:
-
--   Retirement investments
--   Equity investments
--   Fixed-income options
--   Insurance products
-
-## Mistake 11: Not Reviewing Investments Annually
-
-Financial circumstances change.
-
-### Examples
-
--   Marriage
--   Salary increase
--   Children
--   Home purchase
-
-**Better Approach:** Review tax-saving strategies every year.
-
-### Mistake 12: Ignoring Emergency Funds
-
-Some taxpayers invest all surplus money into tax-saving products.
-
-## Why It’s Risky
-
-Unexpected expenses may require immediate cash.
-
-### Better Approach
-
-Build an emergency fund before making long-term commitments.
-
-## Mistake 13: Focusing Only on Short-Term Benefits
-
-Tax planning should support long-term wealth creation.
-
-### Better Approach
-
-Balance:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Tax savings</span></li><li><span class="ico"></span><span>Financial growth</span></li><li><span class="ico"></span><span>Retirement goals</span></li><li><span class="ico"></span><span>Family security</span></li></ul>
-
-## Mistake 14: Not Understanding Lock-In Periods
-
-Some tax-saving products restrict withdrawals.
-
-### Risks
-
--   Liquidity issues
--   Financial stress
-
-**Better Approach:** Understand lock-in requirements before investing.
-
-### Mistake 15: Following Others Blindly
-
-Many people invest based on recommendations from friends or colleagues.
-
-## Why It’s a Problem
-
-Financial situations differ.
-
-**Better Approach:** Create a personalized tax plan.
-
-## Example of a Smart Tax-Saving Strategy
-
-Suppose: Annual Income = ₹12 lakh
-
-Goals:
-
--   Tax reduction
--   Wealth creation
--   Retirement planning
-
-### Potential Allocation
-
--   EPF
--   ELSS
--   NPS
--   Health Insurance
--   This approach combines tax efficiency with financial planning.
-
-## Benefits of Avoiding Tax-Saving Mistakes
-
-**Better Financial Decisions:** More informed investment choices.
-
-**Reduced Tax Burden:** Improved tax efficiency.
-
-**Wealth Creation:** Supports long-term growth.
-
-**Financial Security:** Provides stronger protection against future risks.
-
-## Tax Planning Checklist
-
-<ul class="check-list todo"><li><span class="ico"></span><span>Start early</span></li><li><span class="ico"></span><span>Compare tax regimes</span></li><li><span class="ico"></span><span>Use deductions effectively</span></li><li><span class="ico"></span><span>Maintain records</span></li><li><span class="ico"></span><span>Invest according to goals</span></li><li><span class="ico"></span><span>Diversify investments</span></li><li><span class="ico"></span><span>Review annually</span></li><li><span class="ico"></span><span>Build emergency savings</span></li></ul>
-
-### Who Should Read This Guide?
-
-<ul class="check-list good"><li><span class="ico"></span><span>Salaried employees</span></li><li><span class="ico"></span><span>Freelancers</span></li><li><span class="ico"></span><span>Professionals</span></li><li><span class="ico"></span><span>Business owners</span></li><li><span class="ico"></span><span>Investors</span></li><li><span class="ico"></span><span>Young earners</span></li></ul>
+*This article is general educational content and does not replace advice on an individual's tax return. Verify the law and deadlines that apply to your tax year.*

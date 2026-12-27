@@ -54,7 +54,7 @@ description:
 category: ${category}
 tags:
   - 
-author: Financehub India
+author: Kalyan Kumar R
 date: ${today}
 updated:
 featured: false

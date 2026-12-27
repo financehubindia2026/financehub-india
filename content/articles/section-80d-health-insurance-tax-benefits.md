@@ -11,206 +11,78 @@ tags:
   - Section 80D Deduction
   - Income Tax Planning
   - Health Insurance Guide
-author: Financehub India
+author: Kalyan Kumar R
 date: 2026-01-15
-updated: 2026-06-26
+updated: 2026-12-27
 featured: false
 image:
 coverAlt:
 faqs:
-  - question: What is Section 80D?
-    answer: A tax provision that allows deductions for eligible health insurance premiums and certain medical expenses.
-  - question: Can I claim deductions for my parents’ health insurance?
-    answer: Yes, subject to applicable tax rules and eligibility conditions.
-  - question: Is family floater insurance eligible under Section 80D?
-    answer: Yes, eligible premiums may qualify.
-  - question: Are preventive health check-ups covered?
-    answer: Certain preventive health check-up expenses may qualify within prescribed limits.
-  - question: Should I buy health insurance only for tax savings?
-    answer: No. Financial protection should be the primary objective.
+  - question: "Can I claim the deduction under the new tax regime?"
+    answer: "No. Section 126 is part of Chapter VIII, and Section 202(2) generally excludes Chapter VIII deductions from the default concessional regime, subject to listed exceptions that do not include Section 126. The equivalent deduction is also unavailable under the Section 115BAC regime for the relevant old-Act years."
+  - question: "Can I claim a deduction for parents' insurance?"
+    answer: "Potentially, if you paid the eligible premium, meet the payment rules and use a tax regime that permits the deduction. The parent group has a separate limit."
+  - question: "Is preventive health check-up an extra deduction?"
+    answer: "No. The ₹5,000 check-up limit sits within the applicable premium/check-up limit."
+  - question: "Should I buy insurance only to save tax?"
+    answer: "No. Choose cover for the medical and financial risks it addresses. Any tax benefit is secondary and conditional."
 ---
-<p class="lead">Health insurance is primarily purchased to protect against rising medical costs. However, it also provides an additional advantage:</p>
 
-<div class="fact-callout"><span class="fact-icon">💡</span><div class="fact-body"><span class="fact-label">Did You Know?</span><p>Under the new tax regime for FY 2026-27, income up to ₹12 lakh can be effectively tax-free thanks to the Section 87A rebate — and up to ₹12.75 lakh for salaried taxpayers after the standard deduction.</p><span class="fact-source">Source: Union Budget 2026 / Income Tax Department</span></div></div>
+<p class="lead">Health insurance is first a way to manage the financial impact of medical treatment. Tax relief may be available as an additional benefit, but eligibility depends on the tax year, the tax regime selected, the people covered and how the premium was paid. This guide explains the former Section 80D and its corresponding provision under the Income-tax Act, 2025.</p>
 
-## Tax Savings
+<div class="fact-callout"><span class="fact-icon">ℹ️</span><div class="fact-body"><span class="fact-label">Which tax law applies?</span><p>For income earned from 1 April 2025 to 31 March 2026 (AY 2026–27), the Income-tax Act, 1961 continues to apply. For income earned from 1 April 2026 to 31 March 2027 (Tax Year 2026–27), use the Income-tax Act, 2025. The old Act still governs earlier tax years and related proceedings. Check the applicable year and regime before using a deduction or rate.</p><span class="fact-source"><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department: new Act transition FAQs</a> · <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Official tax calculator guidance</a></span></div></div>
 
-Under Section 80D of the Income Tax Act, eligible taxpayers can claim deductions for health insurance premiums paid for themselves and their family members.
+## Section 80D and Section 126: what changed?
 
-This makes health insurance an important tool for both financial protection and tax planning.
+For income governed by the Income-tax Act, 1961, the relevant provision is Section 80D. From Tax Year 2026–27, the corresponding provision is Section 126 of the Income-tax Act, 2025. The new Act reorganised the law and changed the section number; it did not remove the health-insurance deduction from the law altogether.
 
-This guide explains Section 80D, deduction limits, eligibility rules, benefits, and strategies for maximizing health insurance tax savings in 2026.
+**Important regime point:** the deduction is not available when income is computed under the default concessional regime (Section 115BAC of the 1961 Act or Section 202(1) of the 2025 Act). A taxpayer who validly opts for the old/normal regime may be able to claim it, subject to all conditions.
 
-## What Is Section 80D?
+## Limits under Section 126 for Tax Year 2026–27
 
-Section 80D is a provision under the Income Tax Act that allows eligible taxpayers to claim deductions for health insurance premiums and certain medical expenses.
+For an individual, the Act sets separate limits for the taxpayer's family and for parents. The following are maximum statutory limits, not automatic deductions:
 
-### Simple Meaning
+| Payment or expense | Maximum limit |
+|---|---:|
+| Health insurance / eligible preventive check-up for self, spouse and dependent children | ₹25,000 |
+| Health insurance / eligible preventive check-up for parent(s) | ₹25,000 |
+| Eligible medical expenses for a senior citizen in the taxpayer's family, where no health insurance premium is paid for that person | ₹50,000 |
+| Eligible medical expenses for a senior-citizen parent, where no health insurance premium is paid for that person | ₹50,000 |
+| Higher insurance-premium limit where the covered person is a senior citizen | ₹50,000 instead of ₹25,000 for the relevant group |
 
-If you pay health insurance premiums, you may be able to reduce your taxable income.
+The overall cap for each group is ₹50,000. The preventive-health-check-up component is limited to ₹5,000 within the relevant premium/check-up limit; it is not an extra ₹5,000 on top. The statutory definition of family for this section includes the spouse and dependent children. Parent coverage is a separate group.
 
-## Why Section 80D Is Important
+For AY 2026–27 and earlier years, check the exact Section 80D wording and conditions applicable to that year. Do not copy a Tax Year 2026–27 table into an earlier return without checking the law.
 
-**Tax Savings:** Reduces taxable income.
+## Example: how the limit works
 
-**Encourages Health Insurance:** Promotes financial preparedness for medical emergencies.
+Assume a taxpayer below 60 pays ₹18,000 for an eligible policy covering self, spouse and dependent children, and ₹32,000 for a policy covering parents who are also below 60. If the taxpayer uses a regime that permits the deduction and all payment conditions are met, the eligible amounts are limited to ₹18,000 for the first group and ₹25,000 for the parent group. The example illustrates the cap only; it is not a tax calculation or a recommendation to buy a policy.
 
-**Family Protection:** Supports insurance coverage for family members.
+## Payment and documentation rules
 
-**Better Financial Planning:** Combines healthcare security with tax efficiency.
+- Pay health-insurance premiums through a mode other than cash. Cash is permitted for eligible preventive health check-ups under the statutory conditions.
+- Keep the insurer's premium receipt, policy schedule, payment proof and details of the covered persons.
+- If claiming eligible medical expenses for a senior citizen without insurance, retain bills and payment records.
+- For a multi-year premium paid in one year, the deduction is generally spread across the relevant tax years as prescribed; do not claim the full amount in one year automatically.
+- Confirm whether an employer-provided policy or a policy paid by another family member is actually eligible to be claimed by you.
 
-## Who Can Claim Section 80D Deductions?
+## What Section 80D does not mean
 
-The deduction may generally be claimed by:
+A deduction reduces the income on which tax is calculated; it is not a cash refund of the premium. A policy is not automatically suitable because it offers a tax deduction. Check coverage, exclusions, waiting periods, co-payment, room-rent limits, restoration conditions, network hospitals and claim procedures before choosing cover.
 
-<ul class="check-list good"><li><span class="ico"></span><span>Salaried employees</span></li><li><span class="ico"></span><span>Self-employed individuals</span></li><li><span class="ico"></span><span>Professionals</span></li><li><span class="ico"></span><span>Hindu Undivided Families (subject to applicable tax rules)</span></li></ul>
+## A practical decision checklist
 
-### Eligible Family Members
+1. Identify whether the return is for AY 2026–27 under the 1961 Act or Tax Year 2026–27 under the 2025 Act.
+2. Compare the normal/old regime with the default concessional regime using the official calculator.
+3. Check whether the chosen regime permits Section 80D / Section 126.
+4. Separate premiums for self/family and parents; verify age-based limits.
+5. Confirm that premiums were paid using an eligible mode and retain records.
+6. Claim only the amount actually eligible, within the statutory group caps.
 
-Health insurance premiums paid for the following may qualify:
+## Official references
 
--   Self
--   Spouse
--   Dependent children
--   Parents
--   Subject to prevailing tax regulations.
+- <a href="https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf" target="_blank" rel="noopener noreferrer">Income-tax Act, 2025 — Section 126 (Income Tax Department)</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq" target="_blank" rel="noopener noreferrer">Income Tax Department — transition and tax-year FAQs</a>
+- <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um" target="_blank" rel="noopener noreferrer">Income Tax Department — tax calculator manual</a>
 
-### Section 80D Deduction Limits
-
-Deduction limits depend on the age of the insured persons and applicable tax rules for the financial year.
-
-Since tax provisions can change, taxpayers should verify the latest limits before filing returns.
-
-### General Principle
-
-Higher deductions may be available when insuring senior citizen parents, subject to current regulations.
-
-## Example of Section 80D Tax Saving
-
-Suppose:
-
--   Annual Income = ₹12 lakh
--   Health Insurance Premium = Eligible amount
-
-Result:
-
-Taxable income may reduce according to applicable Section 80D provisions.
-
-## Health Insurance Policies Eligible Under Section 80D
-
-**Individual Health Insurance:** Premiums paid for self may qualify.
-
-### Family Floater Plans
-
-Premiums covering spouse and children may qualify.
-
-### Parents’ Health Insurance
-
-Premiums paid for parents may also qualify under applicable rules.
-
-**Senior Citizen Health Insurance:** Often provides significant tax-saving opportunities.
-
-## Benefits of Buying Health Insurance for Parents
-
-Apart from healthcare protection:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Potential tax benefits</span></li><li><span class="ico"></span><span>Better financial planning</span></li><li><span class="ico"></span><span>Reduced emergency expenses</span></li><li><span class="ico"></span><span>Family security</span></li></ul>
-
-### Preventive Health Check-Up Benefits
-
-Certain preventive health check-up expenses may qualify for tax benefits within prescribed limits and conditions.
-
-## Why Preventive Health Check-Ups Matter
-
--   Early disease detection
--   Better health management
--   Reduced long-term medical costs
-
-### Payment Rules for Section 80D
-
-To claim deductions:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Maintain proper payment records</span></li><li><span class="ico"></span><span>Follow applicable payment requirements</span></li><li><span class="ico"></span><span>Retain policy documents</span></li></ul>
-
-## Benefits of Section 80D
-
-**Lower Tax Liability:** Primary advantage of the deduction.
-
-**Encourages Insurance Coverage:** Supports responsible financial behavior.
-
-**Family Healthcare Security:** Protects loved ones financially.
-
-**Better Long-Term Planning:** Combines health and tax planning.
-
-## Common Mistakes Under Section 80D
-
-**Not Keeping Premium Receipts:** Documentation is important.
-
-**Ignoring Parents’ Insurance:** Potential deductions may be missed.
-
-**Delaying Health Insurance Purchase:** Reduces both protection and tax-saving opportunities.
-
-**Misunderstanding Eligibility Rules:** Always review current tax provisions.
-
-## Health Insurance vs Medical Emergency Costs
-
-Consider: Hospitalization expenses can be substantial.
-
-Without insurance:
-
--   Savings may be affected
--   Financial goals may be delayed
-
-With insurance:
-
-Medical costs may be partially or fully covered according to policy terms
-
-Tax benefits may also be available
-
-## How Section 80D Supports Financial Planning
-
-Health insurance provides:
-
-<ul class="check-list good"><li><span class="ico"></span><span>Risk management</span></li><li><span class="ico"></span><span>Emergency preparedness</span></li><li><span class="ico"></span><span>Tax efficiency</span></li><li><span class="ico"></span><span>Family protection</span></li></ul>
-
-These benefits make it an essential part of financial planning.
-
-## Combining Section 80C and Section 80D
-
-Many taxpayers use both sections.
-
-### Section 80C
-
-Focuses on investments and savings.
-
-Examples:
-
--   PPF
--   ELSS
--   EPF
--   Life insurance
-
-### Section 80D
-
--   Focuses on health insurance.
--   Together, they can significantly improve tax efficiency.
-
-### Who Should Prioritize Section 80D?
-
-<ul class="check-list good"><li><span class="ico"></span><span>Families with children</span></li><li><span class="ico"></span><span>Working professionals</span></li><li><span class="ico"></span><span>Individuals supporting parents</span></li><li><span class="ico"></span><span>Self-employed taxpayers</span></li><li><span class="ico"></span><span>Senior citizens</span></li></ul>
-
-## Smart Tax Planning Tips
-
-### Buy Adequate Coverage
-
-Tax benefits should not be the only consideration.
-
-### Include Parents If Appropriate
-
-May enhance family protection and tax planning.
-
-**Maintain Documentation:** Keep policy and premium records organized.
-
-### Review Annually
-
-Health needs and tax rules may change.
+*This article is general educational information, not individual tax or insurance advice. Tax rules and policy terms can change. Confirm your facts and the current law before filing a return or purchasing cover.*

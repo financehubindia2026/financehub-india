@@ -50,9 +50,9 @@ for(const file of ['ads.txt','favicon.ico','apple-touch-icon.png','icon-192.png'
 }
 
 const items = JSON.parse(read('search.json')).map(entry=>{
-  assert(/^\/articles\/[a-z0-9-]+\.html$/.test(entry.url));
-  assert(fs.existsSync(entry.url.slice(1)),entry.url);
-  return {...entry,url:clean(entry.url)};
+  assert(/^\/articles\/[a-z0-9-]+$/.test(entry.url));
+  assert(fs.existsSync(entry.url.slice(1)+".html"),entry.url);
+  return entry;
 });
 const byPath = new Map(items.map(it=>[it.url,it]));
 assert.equal(byPath.size,items.length);
@@ -68,11 +68,11 @@ topicDOM('.topic').each((_,el)=>{
   categories.set(category,{url:a.attr('href'),symbol:topicDOM.html(a.find('.symbol')),matches});
 });
 const topics=topicDOM.html();
-const list=[];
+
 const publisherMeta='<meta name="google-adsense-account" content="'+publisher+'">';
 function render(file,{title,desc,body,current='',index=true,article=false,schema=[],ads=false}){
   const url=SITE_URL+clean('/'+file);
-  if(index)list.push(url);
+
   const html=`<!doctype html>
 <html lang="en-IN" data-theme="light">
 <head>
@@ -110,7 +110,13 @@ ${footer}
   out(file,html);
 }
 const home=tpl('home').replace('{{topics}}',topics).replaceAll('{{count}}',items.length)
-  .replace(/{{(home-[a-z]+)}}/g,(_,name)=>placement(name));
+  .replace(/{{(home-[a-z]+)}}/g,(_,name)=>placement(name))
+  .replace(/(<a class="guide" href="\/articles\/([a-z0-9-]+)"[\s\S]*?)\d+ min read/g,(_,card,slug)=>{
+    const source=load(read('articles/'+slug+'.html'));
+    const duration=source('.article-hero-meta').text().match(/\d+ min read/);
+    assert(duration,slug);
+    return card+duration[0];
+  });
 render('index.html',{title:'FinanceHub India – Personal Finance Guides & Calculators',desc:'Browse '+items.length+' guides on money in India. Compare SIPs, calculate loan payments, plan savings and explore your investing style.',current:'home',body:home,ads:true,
   schema:[{'@context':'https://schema.org','@type':'WebSite',name:'FinanceHub India',url:SITE_URL+'/',inLanguage:'en-IN'}]});
 render('about.html',{title:'About FinanceHub India',desc:'Meet Kalyan Kumar R and read how FinanceHub India prepares its guides, handles corrections and explains calculator assumptions.',body:tpl('about'),current:'about'});
@@ -141,7 +147,8 @@ for(const [category,c] of categories){
   cards(c.url.slice(1)+'.html',heading,c.matches,desc,`<p class="category-intro">${esc(desc)}</p><div class="start-reading"><a href="/articles/${slug}">${label}</a>${tool?`<a href="/#calc-${tool}">${toolLabel}</a>`:''}</div>`,true);
 }
 // Tag pages remain reachable from the reading experience, but do not compete with guides for indexing.
-for(const name of fs.readdirSync('tag').filter(f=>f.endsWith('.html'))){
+for(const path of JSON.parse(read('generated/.manifest.json')).filter(p=>p.startsWith('tag/'))){
+  const name=path.slice(4);
   const $=load(read('tag/'+name));
   const links=$('.pillar-card h3 a').toArray().map(el=>clean(new URL($(el).attr('href'),SITE_URL+'/tag/'+name).pathname));
   cards('tag/'+name,$('h1').first().text(),links.map(link=>byPath.get(link)),'FinanceHub India guides on '+$('h1').text().replace('#','')+'.');
@@ -190,9 +197,9 @@ function articlePage(file, article){
     const slug=path.basename(file,'.html');
     const worksheets={
       '50-30-20-budget-rule':'split', 'personal-budget-guide':'split',
-      'emergency-fund-planning-guide':'reserve', 'how-much-invest-in-sip-every-month':'room',
+      'emergency-fund-planning-guide':'reserve', 'money-management-rules':'room',
       'how-to-start-a-sip-in-india':'units','how-mutual-fund-nav-works':'units',
-      'debt-management-strategies':'room','debt-free-living-guide':'room',
+      'debt-management-strategies':'room','personal-finance-for-beginners-india':'room',
       'goal-based-investing-guide':'gap','smart-financial-goals-guide':'gap',
       'what-is-recurring-deposit-rd':'gap','best-saving-habits':'gap'
     };
@@ -202,8 +209,6 @@ function articlePage(file, article){
 }
 for(const it of items)articlePage(it.url.slice(1)+'.html',true);
 for(const file of ['privacy-policy.html','terms-of-use.html','disclaimer.html'])articlePage(file,false);
-out('search.json',JSON.stringify(items));
+for(const file of ['search.json','sitemap.xml','rss.xml'])out(file,read(file));
 out('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+SITE_URL+'/sitemap.xml\n');
-out('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+list.sort().map(url=>'<url><loc>'+esc(url)+'</loc></url>').join('\n')+'\n</urlset>\n');
-out('rss.xml',read('rss.xml').replace(/\.html(?=<)/g,'').replace('personal finance guides, market data, and calculators','personal finance guides and calculators').replace('Personal finance guides, market data, and calculators','Personal finance guides and calculators'));
-console.log('Built '+items.length+' articles and '+categories.size+' categories. '+list.length+' canonical URLs in sitemap.');
+console.log('Built '+items.length+' articles and '+categories.size+' categories.');

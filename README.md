@@ -1,12 +1,12 @@
 # FinanceHub India 🇮🇳
 
-India's trusted finance hub — **live NIFTY 50, SENSEX, Bank Nifty, India VIX, USD/INR, Gold, Silver, Brent & WTI crude prices**, a **live market news feed**, and a full suite of SIP / EMI / FD / Compound Interest / Retirement / Tax / Goal calculators — all running **100% free** on Vercel's Hobby plan.
+## Current publishing workflow
 
-The original static design (layout, typography, color palette, animations, dark mode, calculators, quiz) is **fully preserved**. This project only adds: live data, automation, an API layer, SEO, and accessibility improvements.
+Follow the [current Vercel publishing guide](theme/README.md). The notes below describe the earlier version. The live site uses the theme in this repository, with historical market information kept in the archive.
 
 ---
 
-## ✨ What's live vs. static
+## Historical features and setup notes
 
 | Feature | Status |
 |---|---|
