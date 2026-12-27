@@ -2,11 +2,11 @@
   "name": "financehub-india",
   "version": "1.0.0",
   "private": true,
-  "description": "FinanceHub India — live NIFTY/SENSEX/Bank Nifty/India VIX/USD-INR/Gold/Silver/Brent/WTI market data, live financial news, and SIP/EMI/FD/Tax/Retirement calculators. 100% free Vercel Hobby deployment.",
+  "description": "FinanceHub India — personal finance guides, calculators and investor quiz.",
   "type": "module",
   "scripts": {
     "dev": "vercel dev",
-    "build": "npm run build:partials",
+    "build": "node theme/build.mjs",
     "build:partials": "node scripts/build-partials.js",
     "build:partials:check": "node scripts/build-partials.js --check",
     "new:article": "node scripts/new-article.js",
@@ -16,7 +16,8 @@
     "migrate": "node scripts/migrate.js",
     "clean": "node scripts/clean.js",
     "start": "vercel dev",
-    "deploy": "vercel --prod"
+    "deploy": "vercel --prod",
+    "check:site": "node theme/check.mjs"
   },
   "engines": {
     "node": ">=18.x"

@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "outputDirectory": ".",
-
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/(.*)",
@@ -41,9 +40,21 @@
           "value": "public, max-age=300, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/ads.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
     }
   ],
-
   "redirects": [
     {
       "source": "/articles/how-to-create-a-monthly-budget",
@@ -56,7 +67,7 @@
       "permanent": true
     }
   ],
-
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "buildCommand": "npm run build"
 }
