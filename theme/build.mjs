@@ -19,6 +19,31 @@ const parts = read('partials/head.html');
 const publisher=parts.match(/ca-pub-\d{16}/)?.[0];
 const ga=parts.match(/G-[A-Z0-9]{10}/)?.[0];
 assert(publisher && ga && read('ads.txt').includes(publisher.slice(3)), 'Check the Google publisher ID in ads.txt and partials/head.html');
+const units=JSON.parse(read('theme/placements.json'));
+function placement(name){
+  const id=units[name];
+  assert(typeof id==='string' && (id==='' || /^\d{1,12}$/.test(id)), 'Expected an empty string or a numeric AdSense unit ID for '+name);
+  return `<div hidden id="ad-${name}" class="placement" data-placement="${name}"${id?' data-unit="'+id+'"':''} role="region" aria-label="Advertisement"><span class="placement-label" aria-hidden="true">Advertisement</span></div>`;
+}
+
+// Break at the section boundary nearest the midpoint, never inside a paragraph, table or list.
+function placeArticleAds($,content){
+  const children=content.find('article.article-prose').children().toArray();
+  const lengths=children.map(el=>$(el).text().trim().length);
+  const half=lengths.reduce((n,count)=>n+count,0)/2;
+  let best, distance=Infinity, offset=0;
+  children.forEach((el,i)=>{
+    if(i>0 && el.name==='h2' && !/^h[1-6]$/.test(children[i-1].name) && Math.abs(offset-half)<distance){
+      best=el;
+      distance=Math.abs(offset-half);
+    }
+    offset+=lengths[i];
+  });
+  assert(best,'Article needs a section break for the in-article placement');
+  $(best).before(placement('article-middle'));
+  content.find('.article-body-col > .author-box').after(placement('article-end'));
+  content.find('aside.sidebar').append(placement('article-sidebar'));
+}
 fs.rmSync('dist',{recursive:true,force:true});
 for(const file of ['ads.txt','favicon.ico','apple-touch-icon.png','icon-192.png','icon-512.png','logo.png','og-image.png','css/style.css','theme/growth.webp','theme/growth-night.webp','theme/guides.webp','theme/inter.woff2','theme/inter-license.txt','theme/site.css','theme/site.js','theme/site.webmanifest']){
   out(path.basename(file),fs.readFileSync(file));
@@ -84,7 +109,8 @@ ${footer}
 </body></html>\n`;
   out(file,html);
 }
-const home=tpl('home').replace('{{topics}}',topics).replaceAll('{{count}}',items.length);
+const home=tpl('home').replace('{{topics}}',topics).replaceAll('{{count}}',items.length)
+  .replace(/{{(home-[a-z]+)}}/g,(_,name)=>placement(name));
 render('index.html',{title:'FinanceHub India – Personal Finance Guides & Calculators',desc:'Browse '+items.length+' guides on money in India. Compare SIPs, calculate loan payments, plan savings and explore your investing style.',current:'home',body:home,ads:true,
   schema:[{'@context':'https://schema.org','@type':'WebSite',name:'FinanceHub India',url:SITE_URL+'/',inLanguage:'en-IN'}]});
 render('about.html',{title:'About FinanceHub India',desc:'Meet Kalyan Kumar R and read how FinanceHub India prepares its guides, handles corrections and explains calculator assumptions.',body:tpl('about'),current:'about'});
@@ -160,6 +186,7 @@ function articlePage(file, article){
   }
   const title=$('title').first().text(),desc=$('meta[name="description"]').attr('content');
   if(article){
+    placeArticleAds($,content);
     const slug=path.basename(file,'.html');
     const worksheets={
       '50-30-20-budget-rule':'split', 'personal-budget-guide':'split',

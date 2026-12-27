@@ -10,6 +10,7 @@
    </div>
  </div>
 </section>
+{{home-hero}}
 <section id="categories" class="wrap band">
  <div class="section-head"><h2>Explore by category</h2><a href="/guides">View all {{count}} guides</a></div>
  {{topics}}
@@ -25,6 +26,7 @@
       <div class="guide-text"><div class="guide-meta"><b>Tax Saving</b><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 4 min read</span></div><h3>Old vs new tax regime explained</h3></div></a>
  </div>
 </section>
+{{home-guides}}
 <section id="calculators" class="calc-section"><div class="wrap">
   <div class="section-head"><h2>Finance calculators</h2></div>
   <div class="calc-tabs">
@@ -53,6 +55,7 @@
 
   <p class="footnote">Estimates assume constant rates. Actual results can vary. These tools are for education only.</p>
 </div></section>
+{{home-calculators}}
 <section id="quiz" class="quiz-area wrap">
  <div><span class="eyeline">Investor quiz</span><h2>What kind of investor are you?</h2><p>Answer five questions about your goals, habits and comfort with risk. Get a reading list based on your answers.</p></div>
  <div class="quiz-card" aria-live="polite">

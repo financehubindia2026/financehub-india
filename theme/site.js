@@ -561,6 +561,104 @@ if(contact) contact.onsubmit=async e=>{
   }
 };
 
+const placements=all('[data-placement]');
+const preview=placements.length>0 && new URLSearchParams(location.search).get('ad-preview')==='1';
+
+// These are local layout samples only. Never insert a Google tag in preview mode.
+function showPlacements(){
+  const labels={
+    'home-hero':['Hero','Responsive banner'],
+    'home-guides':['Featured guides','Horizontal display'],
+    'home-calculators':['Calculators','Responsive banner'],
+    'article-sidebar':['Sidebar','300 × 250 display'],
+    'article-middle':['Middle','In-article'],
+    'article-end':['End','Multiplex']
+  };
+  document.querySelector('meta[name="robots"]').content='noindex,follow';
+  const home=document.body.classList.contains('homepage');
+  const nav=document.createElement('nav');
+  nav.className='placement-nav';
+  nav.setAttribute('aria-label','Ad preview');
+  function link(title,url){
+    const a=document.createElement('a');
+    a.textContent=title;
+    a.href=url;
+    nav.append(a);
+  }
+  const title=document.createElement('strong');
+  title.textContent='Ad preview';
+  nav.append(title);
+  for(const [key,[position,format]] of Object.entries(labels)){
+    const box=get('ad-'+key);
+    if(!box)continue;
+    link(position,'#'+box.id);
+    const sample=document.createElement('div');
+    sample.className='placement-sample';
+    const type=document.createElement('b');
+    type.textContent=format;
+    sample.append(type,'Preview only');
+    box.append(sample);
+    box.hidden=false;
+  }
+  link(home?'Article preview':'Home preview',(home?'/articles/50-30-20-budget-rule':'/')+'?ad-preview=1');
+  link('Exit preview',location.pathname);
+  get('main-content').prepend(nav);
+}
+if(preview)showPlacements();
+
+// Called once on the production site after consent and a successful script load.
+function requestPlacements(client){
+  for(const box of placements){
+    if(!box.dataset.unit || !box.hidden)continue;
+    const kind=box.dataset.placement;
+    const unit=document.createElement('ins');
+    unit.className='adsbygoogle';
+    unit.dataset.adClient=client;
+    unit.dataset.adSlot=box.dataset.unit;
+    unit.style.display='block';
+    if(kind==='article-sidebar'){
+      unit.style.width='300px';
+      unit.style.height='250px';
+    }else if(kind==='article-middle'){
+      unit.style.textAlign='center';
+      unit.dataset.adLayout='in-article';
+      unit.dataset.adFormat='fluid';
+      unit.dataset.fullWidthResponsive='false';
+    }else if(kind==='article-end'){
+      unit.dataset.adFormat='autorelaxed';
+    }else{
+      unit.dataset.adFormat='horizontal';
+      unit.dataset.fullWidthResponsive='true';
+    }
+    // Give responsive units real, visible dimensions before requesting an ad.
+    box.hidden=false;
+    if(box.clientWidth < (kind==='article-sidebar'?300:250)){
+      box.hidden=true;
+      continue;
+    }
+    box.append(unit);
+    const observer=new MutationObserver(()=>{
+      box.hidden=unit.dataset.adStatus==='unfilled';
+    });
+    observer.observe(unit,{attributes:true,attributeFilter:['data-ad-status']});
+    try{
+      (window.adsbygoogle=window.adsbygoogle||[]).push({});
+      // A blocked or stalled library may never report a status. Leave rendered units alone.
+      setTimeout(()=>{
+        if(!unit.dataset.adStatus && !unit.childElementCount){
+          observer.disconnect();
+          box.hidden=true;
+          unit.remove();
+        }
+      },20000);
+    }catch{
+      observer.disconnect();
+      box.hidden=true;
+      unit.remove();
+    }
+  }
+}
+
 // Keep publisher verification static. Load optional services only after the visitor opts in.
 function privacyControls(){
   const box=get('privacy-options');
@@ -569,15 +667,16 @@ function privacyControls(){
   try{initial=localStorage.getItem(key);}catch{}
   const production=location.hostname==='financehub-india.vercel.app';
   let enabled=false;
-  function loadScript(src,external=false){
+  function loadScript(src,external=false,onLoad){
     const script=document.createElement('script');
     script.async=true;
     if(external)script.crossOrigin='anonymous';
+    if(onLoad)script.addEventListener('load',onLoad,{once:true});
     script.src=src;
     document.head.append(script);
   }
   function enable(){
-    if(!production || enabled) return;
+    if(!production || preview || enabled) return;
     enabled=true;
     const measurement=document.body.dataset.measurement;
     window.dataLayer=window.dataLayer||[];
@@ -587,7 +686,9 @@ function privacyControls(){
     loadScript('https://www.googletagmanager.com/gtag/js?id='+measurement);
     if(document.body.dataset.adPage==='true'){
       const client=document.querySelector('meta[name="google-adsense-account"]').content;
-      loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+client,true);
+      loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+client,true,()=>{
+        if(enabled)requestPlacements(client);
+      });
     }
     loadScript('/_vercel/insights/script.js');
     loadScript('/_vercel/speed-insights/script.js');
@@ -596,13 +697,16 @@ function privacyControls(){
     try{localStorage.setItem(key,value);}catch{}
     box.hidden=true;
     if(value==='yes') enable();
-    else if(enabled) location.reload();
+    else if(enabled){
+      enabled=false;
+      location.reload();
+    }
   }
   get('optional-yes').onclick=()=>choose('yes');
   get('optional-no').onclick=()=>choose('no');
   get('privacy-open').onclick=()=>{box.hidden=false;get('optional-no').focus({preventScroll:true});};
   if(initial==='yes')enable();
-  else if(initial!=='no')box.hidden=false;
+  else if(initial!=='no' && !preview)box.hidden=false;
 }
 privacyControls();
 

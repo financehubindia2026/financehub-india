@@ -362,3 +362,26 @@ html:has(dialog[open]){overflow:hidden}
 .worksheet input{width:100%;font-size:1rem;padding:9px 12px;border:1px solid var(--border);background:var(--surface);border-radius:8px;display:block;margin-top:6px}
 .worksheet p{margin:17px 0 0;font-size:1rem;line-height:1.65}
 @media(max-width:710px){#privacy-options{flex-direction:column;gap:12px;align-items:stretch;padding:14px 16px}#privacy-options button{flex:1}.worksheet{padding:17px}}
+
+/* Unconfigured placements use the site's [hidden] rule and take up no space. */
+.placement{min-width:0;text-align:center;scroll-margin-top:24px;line-height:1.4}
+.placement-label{display:block;font-size:.72rem;font-weight:500;letter-spacing:.075em;color:var(--muted);margin-bottom:8px}
+.homepage .placement{width:min(90%,970px);margin:28px auto 0}
+.homepage #ad-home-guides{margin:0 auto 38px}
+.article-body-col .placement{margin:36px 0}
+.article-layout .sidebar:has(.placement:not([hidden])){position:static}
+.sidebar .placement{width:min(300px,100vw);align-self:center}
+.placement-sample{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:100px;border-radius:12px;color:var(--muted);font-size:.83rem;background:var(--bg);border:1px dashed var(--subtle)}
+.placement-sample b{font-weight:620;font-size:1rem;color:var(--ink-2)}
+#ad-article-sidebar .placement-sample{min-height:250px}
+#ad-article-middle .placement-sample{min-height:180px}
+#ad-article-end .placement-sample{min-height:clamp(190px,30vw,300px)}
+.placement-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 22px;background:var(--teal-l);padding:12px 5%;font-size:.91rem;border-bottom:1px solid var(--border)}
+.placement-nav a{color:var(--teal-d);font-weight:550;text-decoration:underline;text-underline-offset:3px;padding-block:5px}
+.placement-nav a:last-child{color:var(--ink-2)}
+@media(max-width:600px){
+ .placement-nav{gap:3px 16px;font-size:.85rem}
+ .placement-nav strong{width:100%;text-align:center}
+ .homepage .placement{margin-top:22px}
+ .homepage #ad-home-guides{margin-bottom:26px}
+}
